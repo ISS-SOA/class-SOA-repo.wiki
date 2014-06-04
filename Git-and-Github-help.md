@@ -1,0 +1,86 @@
+# VCS using Git and Github
+used in: [[CLASS: SOA: Resources]]
+
+## Git Remotes
+- [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
+
+## Git Pull
+
+## Git Status
+
+## Git Add
+
+## Git Amend
+Add anything extra to your last commit
+- [amend new files](http://nathanhoad.net/git-amend-your-last-commit)
+
+## Git Commit
+Write good messages; avoid this: http://xkcd.com/1296/
+
+## Undo changes since last commit
+Undo a single file to last commit:
+
+    git checkout -- file
+    
+Undo all changes since last commit:
+
+    git reset --hard HEAD
+    
+## Move master branch to another commit
+[Git - Move master to branch]: https://stackoverflow.com/questions/6577695/git-move-master-to-branch
+
+    git branch -m master old_master
+    git checkout -b master 2dfdcdd
+
+## Git Push
+- (adv) [Pushing all branches to github](https://stackoverflow.com/questions/1914579/set-up-git-to-pull-and-push-all-branches)
+
+## Git Merge
+- [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
+- [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
+
+## Git Delete
+### Deleting old branches
+
+    git branch -d <merged_branch>
+    git push --delete origin <merged_branch>
+
+
+## Git Tagging
+- [Tagging basics (git-scm.com)](http://git-scm.com/book/en/Git-Basics-Tagging)
+
+## Git Tutorial (advanced)
+- http://pcottle.github.io/learnGitBranching/
+
+## Git branching model (see ~/Dropbox/TEMP/gittest and newgittest for examples)
+- [suggested github branching model to work with stable/hotfix/master/feature/bug](https://gist.github.com/digitaljhelms/4287848)
+- [more complex branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+- [give branches longer descriptions](https://stackoverflow.com/questions/2108405/branch-descriptions-in-git/8858853#8858853)
+
+## Git visualization
+- Git GUI+visualizers
+  http://git-scm.com/downloads/gui
+
+- Git log visualization commands
+  http://danlynn.org/home/2012/4/30/git-branch-visualization-on-command-line.html
+  http://fredkschott.com/post/2014/02/git-log-is-so-2005/
+
+git log commands:
+
+      git log --all --graph
+      git log --all --oneline --graph --color
+      git log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
+      
+- [git aware bash prompt](https://github.com/magicmonty/bash-git-prompt)
+
+## Git under the hood
+  http://slidetocode.com/2013/08/25/how-git-works/
+
+## Fork and Pull model of collaboration:
+  http://www.pontikis.net/blog/how-to-collaborate-on-github-open-source-projects
+
+## Common problems
+    - Asking for password every time / different protocols
+      https://gist.github.com/grawity/4392747
+    - Local git branch ahead of origin/master by n commits
+      http://stackoverflow.com/questions/16288176/your-branch-is-ahead-of-origin-master-by-3-commits
