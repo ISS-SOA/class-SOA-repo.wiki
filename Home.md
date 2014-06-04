@@ -4,4 +4,4 @@ Please use this wiki to find information about our class repo
 
 ## Current list of resources:
 - [[General Notes|resource general]]
-- [[Git and Github Notes|resources git]]
+- [[Git and Github Notes|resource git]]
