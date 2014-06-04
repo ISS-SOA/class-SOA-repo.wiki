@@ -1,4 +1,7 @@
-Home
-Class Info
+SOA Class Home
+
+SOA Github Repo
+
 Resources
+
 Contact
