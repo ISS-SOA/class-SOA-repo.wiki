@@ -1,1 +1,6 @@
-Welcome to the class-SOA-repo wiki!
+# ISS SOA Wiki
+
+Please use this wiki to find information about our class repo
+
+## Current list of resources:
+- [General resource file](resources/resources.md)
