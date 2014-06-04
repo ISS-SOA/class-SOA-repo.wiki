@@ -3,5 +3,5 @@
 Please use this wiki to find information about our class repo
 
 ## Current list of resources:
-- [[General resource file|resources/resources.md]]
-- [Git and Github help](resources/git.md)
+- [[General Notes|resource general]]
+- [[Git and Github Notes|resources git]]
