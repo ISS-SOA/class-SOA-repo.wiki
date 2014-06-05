@@ -10,22 +10,22 @@ used in: [[CLASS: SOA: Resources]]
 
 ## Git Add
 
+## Git Commit
+Write good messages; avoid this: http://xkcd.com/1296/
+
 ## Git Amend
 Add anything extra to your last commit
 - [amend new files](http://nathanhoad.net/git-amend-your-last-commit)
-
-## Git Commit
-Write good messages; avoid this: http://xkcd.com/1296/
 
 ## Undo changes since last commit
 Undo a single file to last commit:
 
     git checkout -- file
-    
+
 Undo all changes since last commit:
 
     git reset --hard HEAD
-    
+
 ## Move master branch to another commit
 [Git - Move master to branch]: https://stackoverflow.com/questions/6577695/git-move-master-to-branch
 
@@ -70,7 +70,7 @@ git log commands:
       git log --all --graph
       git log --all --oneline --graph --color
       git log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
-      
+
 - [git aware bash prompt](https://github.com/magicmonty/bash-git-prompt)
 
 ## Git under the hood
