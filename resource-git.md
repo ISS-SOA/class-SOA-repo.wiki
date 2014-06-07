@@ -11,7 +11,9 @@ used in: [[CLASS: SOA: Resources]]
 ## Git Add
 
 ## Git Commit
-Write good messages; avoid this: http://xkcd.com/1296/
+Write good messages
+  - avoid this: http://xkcd.com/1296/
+  - [Proper Git Commit Messages and an Elegant Git History](http://ablogaboutcode.com/2011/03/23/proper-git-commit-messages-and-an-elegant-git-history/)
 
 ## Git Amend
 Add anything extra to your last commit
