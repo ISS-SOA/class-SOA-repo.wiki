@@ -1,5 +1,4 @@
 # VCS using Git and Github
-used in: [[CLASS: SOA: Resources]]
 
 ## Git Remotes
 - [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
