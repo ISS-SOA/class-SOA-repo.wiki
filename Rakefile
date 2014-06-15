@@ -1,5 +1,5 @@
 require './helpers/wikitoc'
 
 task :side_bar do
-  GithubWikiTOC.side_bar
+  GithubWikiTOC.write_side_bar
 end

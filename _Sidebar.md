@@ -1,8 +1,5 @@
-- [[Home | Home]]
-
-  - [[general | resource general]]
-
-  - [[git | resource git]]
-
-  - [[ruby | resource ruby]]
-
+- [[ Home | Home ]]
+- Resources
+  - [[ General | resource general ]]
+  - [[ Git | resource git ]]
+  - [[ Ruby | resource ruby ]]
