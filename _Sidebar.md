@@ -1,8 +1,8 @@
-[[Home | Home]]
+-[[Home | Home]]
 
-  [[general | resource general]]
+  -[[general | resource general]]
 
-  [[git | resource git]]
+  -[[git | resource git]]
 
-  [[ruby | resource ruby]]
+  -[[ruby | resource ruby]]
 

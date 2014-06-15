@@ -8,8 +8,8 @@ class GithubWikiTOC
       name_a = file_s.gsub('.md', '').split(/-/)
       link = name_a.join(' ')
       name = name_a[name_a.size-1] = "[[#{name_a.last} | #{link}]]"
-      space = '  '*(name_a.size-1)
-      toc << space + name
+      lead = '  '*(name_a.size-1) + '-'
+      toc << lead + name
     end
 
     File.open('_Sidebar.md', 'w') do |file|
