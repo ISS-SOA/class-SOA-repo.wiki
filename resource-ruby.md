@@ -87,7 +87,6 @@ Rubocop
 
 ## Data Visualzation Gems
 - [google_visualr](https://github.com/winston/google_visualr)
--
 
 
 ## Mutations/Mutant
@@ -97,16 +96,6 @@ Rubocop
     - [solinc article](http://solnic.eu/2013/01/23/mutation-testing-with-mutant.html)
     - [sitepoint article](http://www.sitepoint.com/mutation-testing-mutant/)
 
-
-
-## App Examples
-- [Write a Sinatra-based Twitter clone in 200 lines of Ruby code](http://blog.saush.com/2009/04/02/write-a-sinatra-based-twitter-clone-in-200-lines-of-ruby-code/)
-    - User interface
-    - Login and user management
-    - Data modeling
-    - Home page
-    - Friends and followers
-    - Public and direct messages
 
 ## Support for other languages
 
@@ -124,3 +113,13 @@ Use rinruby gem to use preinstalled R in Ruby script. Uses pipes/sockets to comm
 
 ####-Installing R on Heroku
 - [heroku-buildpack-r Sinatra example](https://github.com/virtualstaticvoid/heroku-buildpack-r/tree/master/test/ruby)
+
+
+## App Examples
+- [Write a Sinatra-based Twitter clone in 200 lines of Ruby code](http://blog.saush.com/2009/04/02/write-a-sinatra-based-twitter-clone-in-200-lines-of-ruby-code/)
+    - User interface
+    - Login and user management
+    - Data modeling
+    - Home page
+    - Friends and followers
+    - Public and direct messages

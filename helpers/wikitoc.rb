@@ -22,18 +22,14 @@ class GithubWikiTOC
 
   def self.print_resources(resources_h, link_head=[])
     resources_h.each do |main, sub|
+      bulletize = "  "*link_head.size + "- "
       if sub.size > 0
-        yield "  "*link_head.size + "- #{cap_pluralize(main)}"
+        yield bulletize + "#{main.capitalize}"
         print_resources(sub, link_head + [main]) {|line| yield line}
       else
-        yield "  "*link_head.size \
-            + "- [[ #{main.capitalize} | #{(link_head + [main]).join(' ')} ]]"
+        yield bulletize \
+            + "[[ #{main.capitalize} | #{(link_head + [main]).join(' ')} ]]"
       end
     end
-  end
-
-  def self.cap_pluralize(str)
-    final_str = str[str.size-1] == 's' ? str : str+'s'
-    final_str.capitalize
   end
 end
