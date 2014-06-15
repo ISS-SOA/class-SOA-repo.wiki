@@ -13,7 +13,7 @@ class GithubWikiTOC
     end
 
     File.open('_Sidebar.md', 'w') do |file|
-      toc.each { |t| file.puts t }
+      toc.each { |t| file.puts t; file.puts }
     end
     #toc.each { |t| puts t }
   end
