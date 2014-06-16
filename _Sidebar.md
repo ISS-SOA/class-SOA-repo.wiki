@@ -3,3 +3,4 @@
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Ruby | resource ruby ]]
+  - [[ Sinatra | resource sinatra ]]
