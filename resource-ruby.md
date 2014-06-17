@@ -56,6 +56,11 @@ Install the latest Ruby:
 ## Enumerators
 - [Creating your own enumerator (good starting point)](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 
+## Methods
+- advanced
+  - [dynamically creating methods](http://monkeyandcrow.com/blog/metaruby_monkeying_with_methods/)
+  - [metaprogramming and methods](http://monkeyandcrow.com/blog/metaruby_an_ounce_of_metaprogramming/)
+
 ## Lambdas
 - [Lambdas In Ruby](http://rubymonk.com/learning/books/1-ruby-primer/chapters/34-lambdas-and-blocks-in-ruby/lessons/77-lambdas-in-ruby)
 
@@ -95,6 +100,8 @@ Rubocop
     - (assumes carrierwave already setup with ActiveRecord/DataMapper)
     - carrierwave + sinatra + AWS on Heroku
   - [Setting up CarrierWave and MiniMagick with Sinatra](http://coledotcode.tumblr.com/post/56836607326/setting-up-carrierwave-and-minimagick-with-sinatra)
+- [CarrierWave-Direct gem](https://github.com/dwilkie/carrierwave_direct)
+  - uses [Resque](https://github.com/resque/resque), which uses Redis
 
 ## Data Visualzation Gems
 - [google_visualr](https://github.com/winston/google_visualr)
