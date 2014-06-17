@@ -1,0 +1,5 @@
+# General programming concepts
+
+## Closures
+- [Closures explained](http://qntm.org/closures)
+  - defn: *A closure is a function which has captured ("closed over") one or more of the variables that were in scope when the function was defined.*
