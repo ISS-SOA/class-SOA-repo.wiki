@@ -7,7 +7,9 @@
   - etc.
 
 ## Authentication+Authorization
-- [Sinatra + Warden example](https://github.com/sklise/sinatra-warden-example)
+- Warden
+  - [Sinatra + Warden example](https://github.com/sklise/sinatra-warden-example)
+  - [Wiring up Warden & Sinatra](http://mikeebert.tumblr.com/post/27097231613/wiring-up-warden-sinatra)
 - [sinatra-warden gem](https://github.com/jsmestad/sinatra_warden)
 
 ## Extensions
