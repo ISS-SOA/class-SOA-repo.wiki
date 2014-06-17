@@ -6,6 +6,10 @@
   - Using Sessions
   - etc.
 
+## Authentication+Authorization
+- [Sinatra + Warden example](https://github.com/sklise/sinatra-warden-example)
+- [sinatra-warden gem](https://github.com/jsmestad/sinatra_warden)
+
 ## Extensions
 - Menu interface
   - [simple-navigation](https://github.com/codeplant/simple-navigation)
