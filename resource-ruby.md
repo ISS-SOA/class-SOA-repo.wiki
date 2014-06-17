@@ -85,6 +85,17 @@ Rubocop
 - [Ruby gem structure](https://stackoverflow.com/questions/3307209/what-is-the-modern-way-to-structure-a-ruby-gem)
     - [RubyGem Structure](http://chneukirchen.github.io/rps/)
 
+## Uploading Files
+- CarrierWave gem
+  - [File uploads live demo: Carrierwave + Sinatra](http://vimeo.com/70001769)
+    - carrierwave + sinatra + DB/file?
+  - [A Gentle Introduction to Carrierwave](https://blog.engineyard.com/2011/a-gentle-introduction-to-carrierwave/)
+    - carrierwave + sinatra + AWS
+  - [Using Amazon Web Services S3, with Sinatra and Carrierwave](http://www.webdevstory.com/posts/2)
+    - (assumes carrierwave already setup with ActiveRecord/DataMapper)
+    - carrierwave + sinatra + AWS on Heroku
+  - [Setting up CarrierWave and MiniMagick with Sinatra](http://coledotcode.tumblr.com/post/56836607326/setting-up-carrierwave-and-minimagick-with-sinatra)
+
 ## Data Visualzation Gems
 - [google_visualr](https://github.com/winston/google_visualr)
 
