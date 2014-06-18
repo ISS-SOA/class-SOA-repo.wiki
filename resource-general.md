@@ -20,6 +20,11 @@ see: [[DEV: Git]]
     - Git status
     - TODO reporter
 
+## REPL
+- Pry
+  - [http://www.sitepoint.com/rubyists-time-pry-irb/](http://www.sitepoint.com/rubyists-time-pry-irb/)
+
+
 ## Serialization/Marshaling
 - [Serializing (And Deserializing) Objects With Ruby](http://www.skorks.com/2010/04/serializing-and-deserializing-objects-with-ruby/)
 - [Marshaling from/to file](http://rubylearning.com/satishtalim/object_serialization.html)
