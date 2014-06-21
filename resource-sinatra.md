@@ -1,10 +1,17 @@
 # Sinatra DSL Resources
 
 ## Basic Sinatra Apps
+### Introduction to Sinatra apps
 - [Sinatra Introduction](http://www.sinatrarb.com/intro.html)
   - Getting Started
   - Using Sessions
   - etc.
+
+### HAML and Layouts
+- [An Introduction to Haml and Sinatra](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
+  - Tutorial for learning Haml+Sinatra (classic app style)
+  - layouts and views
+- [Layouts: Blacklisting/Whitelisting](https://stackoverflow.com/questions/17100942/how-to-not-include-layout-haml-in-sinatra-app)
 
 ## Authentication+Authorization
 - Warden
