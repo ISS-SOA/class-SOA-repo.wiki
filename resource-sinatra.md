@@ -12,6 +12,7 @@
   - Tutorial for learning Haml+Sinatra (classic app style)
   - layouts and views
 - [Layouts: Blacklisting/Whitelisting](https://stackoverflow.com/questions/17100942/how-to-not-include-layout-haml-in-sinatra-app)
+- [Forms in Ham](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
 
 ## Authentication+Authorization
 - Warden
