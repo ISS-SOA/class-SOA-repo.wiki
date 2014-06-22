@@ -7,12 +7,18 @@
   - Using Sessions
   - etc.
 
+## Running Sinatra Apps
+- Classic style (avoid)
+- Rackup
+- [Shotgun](http://recipes.sinatrarb.com/p/development/shotgun)
+
 ### HAML and Layouts
 - [An Introduction to Haml and Sinatra](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
   - Tutorial for learning Haml+Sinatra (classic app style)
   - layouts and views
 - [Layouts: Blacklisting/Whitelisting](https://stackoverflow.com/questions/17100942/how-to-not-include-layout-haml-in-sinatra-app)
 - [Forms in Ham](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
+- [Dynamically Creating Tables in HAML](https://stackoverflow.com/questions/5521757/how-do-i-create-a-table-using-loops-and-haml-with-ruby)
 
 ## Authentication+Authorization
 - Warden
