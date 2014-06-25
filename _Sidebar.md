@@ -1,6 +1,10 @@
 - [[ Home | Home ]]
+- Reference
+  - [[ Java | reference java ]]
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Ruby | resource ruby ]]
   - [[ Sinatra | resource sinatra ]]
+- Service
+  - [[ Google Analytics | service google_analytics ]]

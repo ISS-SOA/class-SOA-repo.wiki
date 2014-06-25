@@ -1,9 +1,7 @@
 class GithubWikiTOC
 
   def self.write_side_bar
-    file_a = Dir['*.md'].select { |f| f =~ /^[^_]/ }
-    name_a = file_a.map { |f| f.gsub('.md', '') }
-
+    name_a = get_file_names(all_markdown_files)
     res_h = build_resource_tree(name_a)
 
     File.open('_Sidebar.md', 'w') do |file|
@@ -22,14 +20,23 @@ class GithubWikiTOC
 
   def self.print_resources(resources_h, link_head=[])
     resources_h.each do |main, sub|
+      title = main.split(/_/).map {|word| word.capitalize}.join(' ')
       bulletize = "  "*link_head.size + "- "
       if sub.size > 0
-        yield bulletize + "#{main.capitalize}"
+        yield bulletize + "#{title}"
         print_resources(sub, link_head + [main]) {|line| yield line}
       else
         yield bulletize \
-            + "[[ #{main.capitalize} | #{(link_head + [main]).join(' ')} ]]"
+            + "[[ #{title} | #{(link_head + [main]).join(' ')} ]]"
       end
     end
+  end
+
+  def self.all_markdown_files
+    Dir['*.md'].select { |f| f =~ /^[^_]/ }
+  end
+
+  def self.get_file_names(files)
+    files.map { |f| f.gsub('.md', '') }
   end
 end
