@@ -82,7 +82,8 @@ Rubocop
 ## Testing
 ### User Acceptance Testing
 [Watir](http://watir.com)
-
+- [Watir WebDriver](http://watirwebdriver.com)
+- [browser element examples](http://watir.com/examples/)
 
 ## Rake
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
