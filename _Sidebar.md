@@ -6,6 +6,7 @@
 - [[ Home | Home ]]
 - Reference
   - [[ Java | reference java ]]
+  - [[ Python | reference python ]]
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]

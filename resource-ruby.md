@@ -104,6 +104,9 @@ Rubocop
 - [Ruby gem structure](https://stackoverflow.com/questions/3307209/what-is-the-modern-way-to-structure-a-ruby-gem)
     - [RubyGem Structure](http://chneukirchen.github.io/rps/)
 
+## Web Services
+[Sinatra Microframework](resource-sinatra)
+
 ## Uploading Files
 - CarrierWave gem
   - [File uploads live demo: Carrierwave + Sinatra](http://vimeo.com/70001769)
