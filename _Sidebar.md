@@ -10,7 +10,8 @@
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
-  - [[ Ruby | resource ruby ]]
-  - [[ Sinatra | resource sinatra ]]
+  - Ruby
+    - [[ Ruby | resource ruby ruby ]]
+    - [[ Sinatra | resource ruby sinatra ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]

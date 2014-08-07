@@ -105,7 +105,7 @@ Rubocop
     - [RubyGem Structure](http://chneukirchen.github.io/rps/)
 
 ## Web Services
-[Sinatra Microframework](resource-sinatra)
+[Sinatra Microframework](resource-ruby-sinatra)
 
 ## Uploading Files
 - CarrierWave gem
