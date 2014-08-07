@@ -1,8 +1,16 @@
 # ISS SOA Wiki
 
-Please use this wiki to find information about our class repo
+See full table of contents on the right sidebar (Github Wiki)
 
-## Current list of resources:
-- [[General Notes|resource general]]
-- [[Git and Github Notes|resource git]]
-- [[Ruby language|resource ruby]]
+## Current list of areas:
+- References: alternate tools and technologies to class resources
+- Resources: class tools and technologies
+- Service: Third-party web services
+
+*Contribute by cloning this wiki, editing/adding files, and issuing pull request:*
+
+`$ git clone https://github.com/ISS-SOA/class-SOA-repo.wiki.git`
+
+*Use rake task to update side bar menu (new files/resources):*
+
+`$ rake sidebar`
