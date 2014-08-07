@@ -1,6 +1,10 @@
 # Ruby Language Resources
 
+## Ruby Intro & Resources
+[Awesome Ruby - collection of Ruby libraries, tools, frameworks and software](https://github.com/markets/awesome-ruby)
+
 ## Setting up Ruby
+
 ### Installing RVM
 RVM allows you to install many different versions of Ruby! This will be useful when you want to test your code against different versions and platforms.
 #### - RVM for MacOSX
@@ -55,6 +59,10 @@ Install the latest Ruby:
 
 ## Enumerators
 - [Creating your own enumerator (good starting point)](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
+
+## Classes
+### Custom classes vs. Hashes
+- [Sometimes It’s Better To Use A Ruby Hash Than Create A Custom Class](http://lostechies.com/derickbailey/2011/05/25/sometimes-its-better-to-use-a-ruby-hash-than-create-a-custom-class/)
 
 ## Methods
 - advanced
@@ -132,6 +140,10 @@ Use rinruby gem to use preinstalled R in Ruby script. Uses pipes/sockets to comm
 ####-Installing R on Heroku
 - [heroku-buildpack-r Sinatra example](https://github.com/virtualstaticvoid/heroku-buildpack-r/tree/master/test/ruby)
 
+## Advanced
+
+### Multi-threading
+- [Multithreading and Race Conditions](http://carol-nichols.com/2014/07/14/ruby-rust-concurrency/)
 
 ## App Examples
 - [Write a Sinatra-based Twitter clone in 200 lines of Ruby code](http://blog.saush.com/2009/04/02/write-a-sinatra-based-twitter-clone-in-200-lines-of-ruby-code/)

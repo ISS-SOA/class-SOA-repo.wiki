@@ -20,6 +20,12 @@
 - [Forms in Ham](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
 - [Dynamically Creating Tables in HAML](https://stackoverflow.com/questions/5521757/how-do-i-create-a-table-using-loops-and-haml-with-ruby)
 
+### Dashboards
+- [Dashing Sinatra App]()
+
+### IFrames and embedding external webpages
+- [How To Enable IFrame Support on Heroku with Ruby on Rails and Sinatra](http://www.seanbehan.com/how-to-enable-iframe-support-on-heroku-with-ruby-on-rails-and-sinatra)
+
 ## Authentication+Authorization
 - Warden
   - [Sinatra + Warden example](https://github.com/sklise/sinatra-warden-example)

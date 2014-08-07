@@ -1,9 +1,7 @@
 # VCS using Git and Github
 
-## Git Remotes
-- [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
-
-## Git Pull
+## Git Tutorials
+- [Gitimmersion.com](gitimmersion.com)
 
 ## Git Status
 
@@ -27,8 +25,24 @@ Undo all changes since last commit:
 
     git reset --hard HEAD
 
-## Move master branch to another commit
-[Git - Move master to branch]: https://stackoverflow.com/questions/6577695/git-move-master-to-branch
+## Git Remotes
+- [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
+
+## Git Pull
+- [Github Fork, Squash, Pull Requests](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
+- Github pull request articles
+  - [Configuring a Remote for a Fork](https://help.github.com/articles/configuring-a-remote-for-a-fork)
+  - [Syncing a fork](https://help.github.com/articles/syncing-a-fork)
+
+## Branching
+
+### Basic Branching
+
+### Advanced Branching
+- [Move uncommitted changes to a new branch](https://stackoverflow.com/questions/1394797/move-existing-uncommited-work-to-a-new-branch-in-git)
+
+- [Move master branch to another commit](https://stackoverflow.com/questions/6577695/git-move-master-to-branch)
+
 
     git branch -m master old_master
     git checkout -b master 2dfdcdd
@@ -39,6 +53,9 @@ Undo all changes since last commit:
 ## Git Merge
 - [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
 - [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
+
+## Git Rebase
+- [git-scm: Git Rebasing (vs. merging)](http://git-scm.com/book/en/Git-Branching-Rebasing)
 
 ## Git Delete
 ### Deleting old branches
