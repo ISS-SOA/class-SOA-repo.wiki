@@ -79,6 +79,11 @@ Install the latest Ruby:
 Rubocop
 [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
+## Testing
+### User Acceptance Testing
+[Watir](http://watir.com)
+
+
 ## Rake
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
@@ -112,8 +117,10 @@ Rubocop
   - uses [Resque](https://github.com/resque/resque), which uses Redis
 
 ## Data Visualzation Gems
-- [google_visualr](https://github.com/winston/google_visualr)
-
+[google_visualr](https://github.com/winston/google_visualr)
+## ChartKick
+- [ChartKick](http://chartkick.com)
+- See ossdev/sandbox/chart_example/
 
 ## Mutations/Mutant
 ###Mutant:
