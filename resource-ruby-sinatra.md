@@ -20,7 +20,10 @@
 - [Forms in Ham](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
 - [Dynamically Creating Tables in HAML](https://stackoverflow.com/questions/5521757/how-do-i-create-a-table-using-loops-and-haml-with-ruby)
 
-### Dashboards
+## Web APIs
+- [Building a robust JSON API client with Ruby](http://www.binpress.com/tutorial/ruby-tutorial-building-a-robust-json-api-client/140)
+
+## Dashboards
 - [Dashing Sinatra App]()
 
 ### IFrames and embedding external webpages

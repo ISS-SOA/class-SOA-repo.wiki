@@ -13,5 +13,6 @@
   - Ruby
     - [[ Ruby | resource ruby ruby ]]
     - [[ Sinatra | resource ruby sinatra ]]
+  - [[ Ssh Keys | resource SSH_keys ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]
