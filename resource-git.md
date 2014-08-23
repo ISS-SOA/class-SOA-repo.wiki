@@ -7,6 +7,9 @@
 
 ## Git Add
 
+## Gitignore
+- [Common .gitignores by framework, platform, etc.](http://www.gitignore.io)
+
 ## Git Commit
 Write good messages
   - avoid this: http://xkcd.com/1296/
