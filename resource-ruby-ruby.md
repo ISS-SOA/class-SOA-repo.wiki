@@ -56,6 +56,7 @@ Install the latest Ruby:
 ## Ruby Primers
 - [Ruby Learning](http://rubylearning.com/satishtalim/tutorial.html)
 - [Codecademy: Ruby](http://www.codecademy.com/tracks/ruby)
+- [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
 
 ## Enumerators
 - [Creating your own enumerator (good starting point)](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
