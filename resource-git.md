@@ -5,6 +5,10 @@
 
 ## Git Status
 
+## Git Diff
+- [Check difference between local and remote branch](http://stackoverflow.com/questions/1800783/compare-local-git-branch-with-remote-branch)
+- [Only check which files have changed](http://stackoverflow.com/questions/1607337/git-changed-file-summary-like-svn-diff-summarize-svn-status-from-console-no)
+
 ## Git Add
 
 ## Gitignore
