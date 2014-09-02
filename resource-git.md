@@ -18,6 +18,8 @@
 Write good messages
   - avoid this: http://xkcd.com/1296/
   - [Proper Git Commit Messages and an Elegant Git History](http://ablogaboutcode.com/2011/03/23/proper-git-commit-messages-and-an-elegant-git-history/)
+  - [Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
+  - [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
 ## Git Amend
 Add anything extra to your last commit
