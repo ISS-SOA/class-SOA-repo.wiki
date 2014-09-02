@@ -64,6 +64,7 @@ Install the latest Ruby:
 - ['%' notation: quoting and array syntax](http://simpleror.wordpress.com/2009/03/15/q-q-w-w-x-r-s/)
 
 ## Enumerators
+- [Understanding functional map/reduce](http://railspikes.com/2008/8/11/understanding-map-and-reduce)
 - [Creating your own enumerator (good starting point)](http://blog.arkency.com/2014/01/ruby-to-enum-for-enumerator/)
 
 ## Classes
