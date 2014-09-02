@@ -52,7 +52,6 @@ Install the latest Ruby:
 ### RVM for ruby language version control
 - [reclaim ownership of rvm/gems director](https://stackoverflow.com/questions/3853489/installing-gems-using-rvm)
 
-
 ## Ruby Primers
 - [Ruby Learning](http://rubylearning.com/satishtalim/tutorial.html)
 - [Codecademy: Ruby](http://www.codecademy.com/tracks/ruby)
@@ -83,10 +82,6 @@ Install the latest Ruby:
 Rubocop
 [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
-## Rake
-- [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
-- [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
-
 ## Creating Ruby Gems
 - [Make your own gem (rubygems.com)](http://guides.rubygems.org/make-your-own-gem/)
 - [Idiomatic Gem structure](http://timelessrepo.com/making-ruby-gems)
@@ -96,11 +91,6 @@ Rubocop
 - [Semantic Versioning](http://semver.org/)
 - [Running your gem in irb/pry using `bundle console`](http://rakeroutes.com/blog/lets-write-a-gem-part-two/)
     - [Making `bundle console` use pry instead of irb](http://bundler.io/v1.6/bundle_console.html)
-
-## Structure of directories/files
-- [Executable script structure](https://stackoverflow.com/questions/582686/should-i-define-a-main-method-in-my-ruby-scripts)
-- [Ruby gem structure](https://stackoverflow.com/questions/3307209/what-is-the-modern-way-to-structure-a-ruby-gem)
-    - [RubyGem Structure](http://chneukirchen.github.io/rps/)
 
 ## Web Services
 [Sinatra Microframework](resource-ruby-sinatra)

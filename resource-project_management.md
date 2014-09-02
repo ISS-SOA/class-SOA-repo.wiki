@@ -1,0 +1,14 @@
+# Command Line Tools
+
+## Rake
+- [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
+- [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
+
+## Bundler
+- [bundle exec](http://stackoverflow.com/questions/6588674/what-does-bundle-exec-rake-mean)
+  - running system commands in the context of a Gemfile
+
+## Structure of directories/files
+- [Executable script structure](https://stackoverflow.com/questions/582686/should-i-define-a-main-method-in-my-ruby-scripts)
+- [Ruby gem structure](https://stackoverflow.com/questions/3307209/what-is-the-modern-way-to-structure-a-ruby-gem)
+    - [RubyGem Structure](http://chneukirchen.github.io/rps/)
