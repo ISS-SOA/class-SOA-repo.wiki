@@ -57,6 +57,9 @@ Install the latest Ruby:
 - [Codecademy: Ruby](http://www.codecademy.com/tracks/ruby)
 - [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
 
+## Objects in Ruby:  Everything is an object!
+- [Code samples for Ruby objects](http://pastebin.com/TMnV657L)
+
 ## Strings
 - ['%' notation: quoting and array syntax](http://simpleror.wordpress.com/2009/03/15/q-q-w-w-x-r-s/)
 
