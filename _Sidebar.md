@@ -10,9 +10,12 @@
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
+  - [[ Project Management | resource project_management ]]
   - Ruby
     - [[ Ruby | resource ruby ruby ]]
     - [[ Sinatra | resource ruby sinatra ]]
+    - [[ Testing | resource ruby testing ]]
   - [[ Ssh Keys | resource SSH_keys ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]
+- [[ Soa | SOA ]]
