@@ -21,3 +21,7 @@
 [Watir](http://watir.com)
 - [Watir WebDriver](http://watirwebdriver.com)
 - [browser element examples](http://watir.com/examples/)
+
+### Continuous Integration
+- Travis-CI
+  - [Allowed Failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures/)
