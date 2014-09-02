@@ -80,12 +80,6 @@ Install the latest Ruby:
 Rubocop
 [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
-## Testing
-### User Acceptance Testing
-[Watir](http://watir.com)
-- [Watir WebDriver](http://watirwebdriver.com)
-- [browser element examples](http://watir.com/examples/)
-
 ## Rake
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)

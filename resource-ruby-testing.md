@@ -16,3 +16,8 @@
 
 ### Integrated Testing
 - [ra](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
+
+### System Testing
+[Watir](http://watir.com)
+- [Watir WebDriver](http://watirwebdriver.com)
+- [browser element examples](http://watir.com/examples/)
