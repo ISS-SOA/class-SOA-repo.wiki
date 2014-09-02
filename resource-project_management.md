@@ -5,6 +5,8 @@
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
 
 ## Bundler
+- [Why do we need bundler?](http://bundler.io/rationale.html)
+- [Gemfile](http://bundler.io/v1.3/gemfile.html)
 - [bundle exec](http://stackoverflow.com/questions/6588674/what-does-bundle-exec-rake-mean)
   - running system commands in the context of a Gemfile
 
