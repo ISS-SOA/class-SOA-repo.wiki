@@ -19,8 +19,8 @@
 ### Minitest & Sinatra
 - [Sinatra Recipes - Minitest](http://recipes.sinatrarb.com/p/testing/minitest)
 
-### Integrated Testing
-- [ra](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
+### Rakefile for testing
+- [rake/testtask](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
 
 ### System Testing
 [Watir](http://watir.com)
