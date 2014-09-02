@@ -4,15 +4,20 @@
 - [BDD vs TDD (features vs. functions, specs vs. tests)](https://programmers.stackexchange.com/questions/135218/what-is-the-difference-between-bdd-and-tdd)
 
 ### Minitest (Ruby)
-- [Minimalicious testing in Ruby 1.9 with MiniTest](http://blog.arvidandersson.se/2012/03/28/minimalicous-testing-in-ruby-1-9)
-    - best guide of Minitest!
-    - only covers specs (not tests)
-- [Minitest Rakefile to run all tests](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
-- [Mini MiniTest Tutorial](http://www.millwoodonline.co.uk/blog/mini-minitest-tutorial)
-- [Video of Minitest by its author](http://confreaks.com/videos/618-cascadiaruby2011-size-doesn-t-matter)
-    - tests vs specs; idiomatic writing of specs
-    - randomization of test order
-- [Using Ruby's builtin MiniTest](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
+- Minitest Introduction
+  - [Minimalicious testing in Ruby 1.9 with MiniTest](http://blog.arvidandersson.se/2012/03/28/minimalicous-testing-in-ruby-1-9)
+      - best guide of Minitest!
+      - only covers specs (not tests)
+  - [Minitest Rakefile to run all tests](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
+  - [Mini MiniTest Tutorial](http://www.millwoodonline.co.uk/blog/mini-minitest-tutorial)
+  - [Video of Minitest by its author](http://confreaks.com/videos/618-cascadiaruby2011-size-doesn-t-matter)
+      - tests vs specs; idiomatic writing of specs
+      - randomization of test order
+  - [Using Ruby's builtin MiniTest](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
+- [Minitest Cheat Sheet](http://danwin.com/2013/03/ruby-minitest-cheat-sheet/)
+
+### Minitest & Sinatra
+- [Sinatra Recipes - Minitest](http://recipes.sinatrarb.com/p/testing/minitest)
 
 ### Integrated Testing
 - [ra](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
