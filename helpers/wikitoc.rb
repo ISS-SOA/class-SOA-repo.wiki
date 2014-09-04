@@ -21,7 +21,7 @@ class GithubWikiTOC
 
   def self.print_resources(resources_h, link_head = [])
     resources_h.each do |main, sub|
-      title = main.split(/_/).map { |word| word.capitalize }.join(' ')
+      title = main.split(/_/).map { |word| first_letter_cap(word) }.join(' ')
       bulletize = '  ' * link_head.size + '- '
       if sub.size > 0
         yield bulletize + "#{title}"
@@ -48,5 +48,11 @@ class GithubWikiTOC
   Use `rake sidebar` to autogenerate based on directory contents
 -->
 EOS
+  end
+
+  def self.first_letter_cap(word)
+    cap_word = word
+    cap_word[0] = cap_word[0].upcase
+    cap_word
   end
 end

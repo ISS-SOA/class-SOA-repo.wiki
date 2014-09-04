@@ -15,7 +15,9 @@
     - [[ Ruby | resource ruby ruby ]]
     - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
-  - [[ Ssh Keys | resource SSH_keys ]]
+  - [[ SSH Keys | resource SSH_keys ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]
-- [[ Soa | SOA ]]
+- SOA
+  - [[ Architecture | SOA architecture ]]
+  - [[ Class Overview | SOA class_overview ]]
