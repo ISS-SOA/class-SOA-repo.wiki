@@ -48,6 +48,7 @@ Install the latest Ruby:
 ### Install useful packages for Ruby development
 
     $ gem install bundler         # Bundler helps your Ruby applications manage their libraries
+    $ gem install rake            # Rake lets you write scripts you can use to manage your project
 
 ### RVM for ruby language version control
 - [reclaim ownership of rvm/gems director](https://stackoverflow.com/questions/3853489/installing-gems-using-rvm)

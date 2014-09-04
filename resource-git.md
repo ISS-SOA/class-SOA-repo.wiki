@@ -35,6 +35,7 @@ Undo all changes since last commit:
     git reset --hard HEAD
 
 ## Git Remotes
+- [Naming remotes: origin vs. upstream](http://stackoverflow.com/questions/9257533/what-is-the-difference-between-origin-and-upstream-in-github)
 - [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
 
 ## Git Pull
