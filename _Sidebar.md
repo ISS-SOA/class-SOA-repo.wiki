@@ -12,6 +12,7 @@
   - [[ Git | resource git ]]
   - [[ Project Management | resource project_management ]]
   - Ruby
+    - [[ RESTful APIs | resource ruby RESTful_APIs ]]
     - [[ Ruby | resource ruby ruby ]]
     - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
