@@ -7,14 +7,15 @@
 - Reference
   - [[ Java | reference java ]]
   - [[ Python | reference python ]]
+- [[ Resource ruby sinatra | resource ruby sinatra ]]
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Project Management | resource project_management ]]
   - Ruby
+    - [[ HTTP | resource ruby HTTP ]]
     - [[ RESTful APIs | resource ruby RESTful_APIs ]]
     - [[ Ruby | resource ruby ruby ]]
-    - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
   - [[ SSH Keys | resource SSH_keys ]]
 - Service
