@@ -26,6 +26,9 @@
 [Watir](http://watir.com)
 - [Watir WebDriver](http://watirwebdriver.com)
 - [browser element examples](http://watir.com/examples/)
+[Watir+Nokogiri]
+- [Using Watir with Nokogiri](http://zeljkofilipin.com/watir-nokogiri/)
+- [Watir-Nokogiri gem](http://jkotests.wordpress.com/2013/08/21/watir-nokogiri-gem-published/)
 
 ### Continuous Integration
 - Travis-CI
