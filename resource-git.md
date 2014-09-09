@@ -1,31 +1,80 @@
-# VCS using Git and Github
+# Version Control using Git and Github
 
-## Git Tutorials
-- [Gitimmersion.com](gitimmersion.com)
+## Git Introduction and Tutorials
+- (basic) [Gitimmersion.com](gitimmersion.com)
+- (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
 
-## Git Status
+## How Git Works
+- (advanced) [A Hacker’s Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git)
+- (advanced) [How Git Works](http://slidetocode.com/2013/08/25/how-git-works)
 
-## Git Diff
+## Git Commands
+
+### Git Status
+
+### Git Init
+
+### Git Diff
 - [Check difference between local and remote branch](http://stackoverflow.com/questions/1800783/compare-local-git-branch-with-remote-branch)
 - [Only check which files have changed](http://stackoverflow.com/questions/1607337/git-changed-file-summary-like-svn-diff-summarize-svn-status-from-console-no)
 
-## Git Add
+### Git Add
 
-## Gitignore
-- [Common .gitignores by framework, platform, etc.](http://www.gitignore.io)
-
-## Git Commit
+### Git Commit
 Write good messages
   - avoid this: http://xkcd.com/1296/
   - [Proper Git Commit Messages and an Elegant Git History](http://ablogaboutcode.com/2011/03/23/proper-git-commit-messages-and-an-elegant-git-history/)
   - [Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
   - [A Note About Git Commit Messages](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
-## Git Amend
+### Git Amend
 Add anything extra to your last commit
 - [amend new files](http://nathanhoad.net/git-amend-your-last-commit)
 
-## Undo changes since last commit
+### Git Pull
+- [Github Fork, Squash, Pull Requests](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
+- Github pull request articles
+  - [Configuring a Remote for a Fork](https://help.github.com/articles/configuring-a-remote-for-a-fork)
+  - [Syncing a fork](https://help.github.com/articles/syncing-a-fork)
+
+### Git Push
+- (adv) [Pushing all branches to github](https://stackoverflow.com/questions/1914579/set-up-git-to-pull-and-push-all-branches)
+
+### Git Merge
+- [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
+- [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
+
+### Git Rebase
+- [git-scm: Git Rebasing (vs. merging)](http://git-scm.com/book/en/Git-Branching-Rebasing)
+- [How to Rebase a Pull Request](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
+
+### Git Delete
+Deleting local branch:
+
+    git branch -d <merged_branch>
+
+Deleting remote branch:
+
+    git push --delete origin <merged_branch>
+
+
+## Git Tagging
+- [Tagging basics (git-scm.com)](http://git-scm.com/book/en/Git-Basics-Tagging)
+
+
+
+## Setting up Git
+
+### Gitignore
+- [Common .gitignores by framework, platform, etc.](http://www.gitignore.io)
+
+### Git Remotes
+- [Naming remotes: origin vs. upstream](http://stackoverflow.com/questions/9257533/what-is-the-difference-between-origin-and-upstream-in-github)
+- [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
+
+## Common Git Tasks
+###Undo changes since last commit
+
 Undo a single file to last commit:
 
     git checkout -- file
@@ -33,16 +82,6 @@ Undo a single file to last commit:
 Undo all changes since last commit:
 
     git reset --hard HEAD
-
-## Git Remotes
-- [Naming remotes: origin vs. upstream](http://stackoverflow.com/questions/9257533/what-is-the-difference-between-origin-and-upstream-in-github)
-- [Stop tracking a remote branch](https://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git)
-
-## Git Pull
-- [Github Fork, Squash, Pull Requests](https://gun.io/blog/how-to-github-fork-branch-and-pull-request/)
-- Github pull request articles
-  - [Configuring a Remote for a Fork](https://help.github.com/articles/configuring-a-remote-for-a-fork)
-  - [Syncing a fork](https://help.github.com/articles/syncing-a-fork)
 
 ## Branching
 
@@ -56,30 +95,6 @@ Undo all changes since last commit:
 
     git branch -m master old_master
     git checkout -b master 2dfdcdd
-
-## Git Push
-- (adv) [Pushing all branches to github](https://stackoverflow.com/questions/1914579/set-up-git-to-pull-and-push-all-branches)
-
-## Git Merge
-- [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
-- [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
-
-## Git Rebase
-- [git-scm: Git Rebasing (vs. merging)](http://git-scm.com/book/en/Git-Branching-Rebasing)
-- [How to Rebase a Pull Request](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
-
-## Git Delete
-### Deleting old branches
-
-    git branch -d <merged_branch>
-    git push --delete origin <merged_branch>
-
-
-## Git Tagging
-- [Tagging basics (git-scm.com)](http://git-scm.com/book/en/Git-Basics-Tagging)
-
-## Git Tutorial (advanced)
-- http://pcottle.github.io/learnGitBranching/
 
 ## Git branching model (see ~/Dropbox/TEMP/gittest and newgittest for examples)
 - [suggested github branching model to work with stable/hotfix/master/feature/bug](https://gist.github.com/digitaljhelms/4287848)
@@ -101,9 +116,6 @@ git log commands:
       git log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
 
 - [git aware bash prompt](https://github.com/magicmonty/bash-git-prompt)
-
-## Git under the hood
-  http://slidetocode.com/2013/08/25/how-git-works/
 
 ## Fork and Pull model of collaboration:
   http://www.pontikis.net/blog/how-to-collaborate-on-github-open-source-projects
