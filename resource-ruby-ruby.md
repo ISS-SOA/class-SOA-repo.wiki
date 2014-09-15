@@ -36,19 +36,19 @@ Then use Homebrew to install useful development packages and then RVM
 Install several utilities needed by Ruby on Linux:
 - Update your Unix system:
 
-    $ sudo apt-get update
+    `$ sudo apt-get update`
 
 - Get the `curl` utility:
 
-    $ sudo apt-get install curl
+    `$ sudo apt-get install curl`
 
 - Download RVM:
 
-    $ curl -L get.rvm.io | bash -s stable
+    `$ curl -L get.rvm.io | bash -s stable`
 
 - Install RVM:
 
-    $ source ~/.rvm/scripts/rvm
+    `$ source ~/.rvm/scripts/rvm`
 
 ### Installing Ruby (OSX or Linux
 Install the latest Ruby:
