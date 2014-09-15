@@ -48,6 +48,17 @@ Install several utilities needed by Ruby on Linux:
 
 - Install RVM:
 
+=======
+    $ sudo apt-get update
+
+- Get the `curl` utility:
+    $ sudo apt-get install curl
+
+- Download RVM:
+    $ curl -L get.rvm.io | bash -s stable
+
+- Install RVM:
+
     $ source ~/.rvm/scripts/rvm
 
 ### Installing Ruby (OSX or Linux
