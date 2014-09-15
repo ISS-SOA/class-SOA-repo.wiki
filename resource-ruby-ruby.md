@@ -51,18 +51,18 @@ Install several utilities needed by Ruby on Linux:
     `$ source ~/.rvm/scripts/rvm`
 
 
-### Installing Ruby (OSX or Linux
-Install the latest Ruby:
+### Installing Ruby (OSX or Linux)
+Install and use the latest Ruby through RVM:
 
-    $ rvm install ruby-head       # tell RVM to install the latest version of Ruby
-    $ rvm use ruby-head           # tell RVM to use the latest version of Ruby
+    $ rvm install ruby-head
+    $ rvm use ruby-head
 
-Check that RVM has installed the latest Ruby:
+List all the Ruby versions in RVM, and check the current version:
 
-    $ rvm list                    # ask RVM to list all the versions of Ruby you have
-    $ ruby --version              # ask Ruby for its version number
+    $ rvm list
+    $ ruby --version
 
-### Install useful packages for Ruby development
+### Install ruby gems (libraries) for Ruby development
 
     $ gem install bundler         # Bundler helps your Ruby applications manage their libraries
     $ gem install rake            # Rake lets you write scripts you can use to manage your project
