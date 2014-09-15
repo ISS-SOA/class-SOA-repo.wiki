@@ -40,8 +40,8 @@ Install several utilities needed by Ruby on Linux:
     $ sudo apt-get install curl               # Get the curl utility
     $ curl -L get.rvm.io | bash -s stable     # Download RVM
     $ source ~/.rvm/scripts/rvm               # Install RVM
-    
-    $ echo "source $HOME/.rvm/scripts/rvm" >> ~/.bash_profile
+
+    $ echo "source $HOME/.rvm/scripts/rvm" >> ~/.bashrc
 
 
 ### Installing Ruby (OSX or Linux)
