@@ -1,4 +1,16 @@
 ## Heroku
+### Collaborating on Heroku
+- Inviting others
+  - [Heroku guide to add collaborators](https://devcenter.heroku.com/articles/sharing)
+
+    $ heroku sharing:add joe@example.com
+
+- Getting invited
+  - [Heroku guide to being invited to collaborate](https://devcenter.heroku.com/articles/collab)
+
+    $ heroku git:remote --app <appname>
+
+### Deploying on Heroku
 - production mode
     - [on local machine: bundle install --without production](https://stackoverflow.com/questions/21073734/rails-pg-gem-an-error-occurred-while-installing-pg)
         - cannot install pg unless postgresql is installed on machine
