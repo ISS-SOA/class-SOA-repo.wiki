@@ -2,10 +2,12 @@
 ### Collaborating on Heroku
 - Inviting others
   - [Heroku guide to add collaborators](https://devcenter.heroku.com/articles/sharing)
+
     `$ heroku sharing:add joe@example.com`
 
 - Getting invited
   - [Heroku guide to being invited to collaborate](https://devcenter.heroku.com/articles/collab)
+
     `$ heroku git:remote --app <appname>`
 
 ### Deploying on Heroku
