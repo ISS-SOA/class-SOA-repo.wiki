@@ -10,6 +10,7 @@
 - Resource
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
+  - [[ Heroku | resource heroku ]]
   - [[ Project Management | resource project_management ]]
   - Ruby
     - [[ HTTP | resource ruby HTTP ]]
