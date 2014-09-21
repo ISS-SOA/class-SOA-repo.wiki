@@ -15,14 +15,16 @@
 see: [[DEV: Git]]
 
 ## Editor
-- [Nano: made easy](http://www.tuxradar.com/content/text-editing-nano-made-easy)
-- Emacs
-  - [Beginners tutorial](http://www.tuxradar.com/content/emacs-tutorial-beginners)
-  - [Running shell/terminal in Emacs](http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/)
-- SublimeText vs. TextMate vs. Atom
-- Plugins
-    - Git status
-    - TODO reporter
+- Command Line Text Editors
+  - [Nano: made easy](http://www.tuxradar.com/content/text-editing-nano-made-easy)
+  - Emacs
+    - [Beginners tutorial](http://www.tuxradar.com/content/emacs-tutorial-beginners)
+    - [Running shell/terminal in Emacs](http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/)
+- GUI Text Editors
+  - [SublimeText](http://www.sublimetext.com)
+  - [Atom](https://atom.io)
+    - Intersting Plugins
+      - Git status
 
 ## REPL (Pry)
 [Advantage of Pry over IRB](http://www.sitepoint.com/rubyists-time-pry-irb/)
