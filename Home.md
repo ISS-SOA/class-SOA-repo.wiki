@@ -10,16 +10,17 @@ See full table of contents on the right sidebar (Github Wiki)
 
 ## Contribute to this wiki:
 Contribute by creating an issue for the main class-SOA repo:
+
 [https://github.com/ISS-SOA/class-SOA-repo/issues](https://github.com/ISS-SOA/class-SOA-repo/issues)
 
 ## Clone this wiki
 Clone this wiki if you'd like to fork it and maintain your own version
 
-`$ git clone https://github.com/ISS-SOA/class-SOA-repo.wiki.git`
-`$ cd class-SOA-repo.wiki`
+    $ git clone https://github.com/ISS-SOA/class-SOA-repo.wiki.git
+    $ cd class-SOA-repo.wiki
 
 Edit files you wish to change
 
 Use rake task to update side bar menu (new files/resources):
 
-`$ rake sidebar`
+    $ rake sidebar
