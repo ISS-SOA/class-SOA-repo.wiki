@@ -20,9 +20,11 @@ see: [[DEV: Git]]
     - Git status
     - TODO reporter
 
-## REPL
-- Pry
-  - [http://www.sitepoint.com/rubyists-time-pry-irb/](http://www.sitepoint.com/rubyists-time-pry-irb/)
+## REPL (Pry)
+[Advantage of Pry over IRB](http://www.sitepoint.com/rubyists-time-pry-irb/)
+- how to change your editor for Pry:
+  - Create a file: `~/.pryrc`
+  - Add line: `Pry.config.editor = 'vim'`
 
 
 ## Serialization/Marshaling
