@@ -60,6 +60,8 @@ List all the Ruby versions in RVM, and check the current version:
     $ gem install bundler         # Bundler helps your Ruby applications manage their libraries
     $ gem install rake            # Rake lets you write scripts you can use to manage your project
 
+  - [How do Gems Work? (advanced)](http://www.justinweiss.com/blog/2014/09/29/how-do-gems-work/)
+
 ### RVM for ruby language version control
 - [reclaim ownership of rvm/gems director](https://stackoverflow.com/questions/3853489/installing-gems-using-rvm)
 
@@ -93,9 +95,13 @@ List all the Ruby versions in RVM, and check the current version:
 ## Custom Methods for Core Classes
 - [Wrapping custom methods in a Module (StackOverflow)](https://stackoverflow.com/questions/14860080/add-method-to-base-class-in-the-context-of-module)
 
-## Static Analysis
+## Static Analysis of Style
+[Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
 Rubocop
-[Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
+  - [Rubocop (Github)](https://github.com/bbatsov/rubocop)
+  - [How RuboCop can ease your code review pains](https://netguru.co/blog/how-rubocop-can-ease-your-code)
+Types of offenses:
+  - [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
 ## Creating Ruby Gems
 - [Make your own gem (rubygems.com)](http://guides.rubygems.org/make-your-own-gem/)
