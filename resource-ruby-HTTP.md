@@ -10,8 +10,8 @@ Requesting webpages -- supports multithreaded calling
 
 ### Nokogiri
 Parsing HTML/CSS DOMs
-
-[Nokogiri Homepage (nokogiri.org)](http://nokogiri.org)
+- [Nokogiri Homepage (nokogiri.org)](http://nokogiri.org)
+- [Nokogiri Tutorial](http://thaiwood.io/screen-scraping-with-a-saw-a-nokogiri-tutorial-with-examples/)
 
 Advanced:
 - [Nokogiri as a command-line tool](https://robm.me.uk/ruby/2014/01/06/nokogiri-command-line.html)

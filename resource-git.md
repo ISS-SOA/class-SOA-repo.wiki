@@ -1,10 +1,15 @@
 # Version Control using Git and Github
 
-## Git Introduction and Tutorials
-- (basic) [Gitimmersion.com](gitimmersion.com)
+## Learning Git
+### Git Introduction, Tutorials, References
+- (basic) [Gitimmersion.com](http://gitimmersion.com)
 - (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
 
-## How Git Works
+### Git References
+- [Git-SCM Documentation](http://git-scm.com/doc)
+- [Git Reference](http://gitref.org/)
+
+### How Git Works
 - (advanced) [A Hacker’s Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git)
 - (advanced) [How Git Works](http://slidetocode.com/2013/08/25/how-git-works)
 
