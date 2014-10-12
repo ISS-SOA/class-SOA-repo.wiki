@@ -84,10 +84,13 @@ List all the Ruby versions in RVM, and check the current version:
 ### Custom classes vs. Hashes
 - [Sometimes It’s Better To Use A Ruby Hash Than Create A Custom Class](http://lostechies.com/derickbailey/2011/05/25/sometimes-its-better-to-use-a-ruby-hash-than-create-a-custom-class/)
 
-## Methods
-- advanced
-  - [dynamically creating methods](http://monkeyandcrow.com/blog/metaruby_monkeying_with_methods/)
+## Metaprogramming
+### Methods
+- Basic:
+  - [A new method for making methods](http://rubymonk.com/learning/books/2-metaprogramming-ruby/chapters/25-dynamic-methods/lessons/72-define-method)
   - [metaprogramming and methods](http://monkeyandcrow.com/blog/metaruby_an_ounce_of_metaprogramming/)
+- Advanced:
+  - [dynamically creating methods](http://monkeyandcrow.com/blog/metaruby_monkeying_with_methods/)
 
 ## Lambdas
 - [Lambdas In Ruby](http://rubymonk.com/learning/books/1-ruby-primer/chapters/34-lambdas-and-blocks-in-ruby/lessons/77-lambdas-in-ruby)
