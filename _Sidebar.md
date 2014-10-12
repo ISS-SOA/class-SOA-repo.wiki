@@ -15,7 +15,7 @@
   - Ruby
     - [[ HTTP | resource ruby HTTP ]]
     - [[ RESTful API | resource ruby RESTful_API ]]
-    - [[ Ruby | resource ruby ruby ]]
+    - [[ Ruby Language | resource ruby ruby_language ]]
     - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
   - [[ SSH Keys | resource SSH_keys ]]
