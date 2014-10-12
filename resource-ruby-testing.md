@@ -9,7 +9,9 @@
       - best guide of Minitest!
       - only covers specs (not tests)
   - [A MiniTest::Spec Tutorial: Elegant Spec-Style Testing That Comes With Ruby](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
-  - [Minitest Rakefile to run all tests](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
+    - Minitest vs. Unit (older testing framework)
+    - Minitest matchers/expectations
+    - Using Rake to run all your specs
   - [Video of Minitest by its author](http://confreaks.com/videos/618-cascadiaruby2011-size-doesn-t-matter)
       - tests vs specs; idiomatic writing of specs
       - randomization of test order
