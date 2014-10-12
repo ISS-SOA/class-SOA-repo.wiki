@@ -9,7 +9,6 @@
       - best guide of Minitest!
       - only covers specs (not tests)
   - [Minitest Rakefile to run all tests](http://www.rubyinside.com/a-minitestspec-tutorial-elegant-spec-style-testing-that-comes-with-ruby-5354.html)
-  - [Mini MiniTest Tutorial](http://www.millwoodonline.co.uk/blog/mini-minitest-tutorial)
   - [Video of Minitest by its author](http://confreaks.com/videos/618-cascadiaruby2011-size-doesn-t-matter)
       - tests vs specs; idiomatic writing of specs
       - randomization of test order
@@ -18,6 +17,7 @@
 
 ### Minitest & Sinatra
 - [Sinatra Recipes - Minitest](http://recipes.sinatrarb.com/p/testing/minitest)
+- [Mini MiniTest Tutorial](http://www.millwoodonline.co.uk/blog/mini-minitest-tutorial)
 
 ### Rakefile for testing
 - [rake/testtask](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
