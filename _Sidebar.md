@@ -11,9 +11,9 @@
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Heroku | resource heroku ]]
-  - [[ Project Management | resource project_management ]]
   - Ruby
     - [[ HTTP | resource ruby HTTP ]]
+    - [[ Project Management | resource ruby project_management ]]
     - [[ RESTful API | resource ruby RESTful_API ]]
     - [[ Ruby Language | resource ruby ruby_language ]]
     - [[ Sinatra | resource ruby sinatra ]]
