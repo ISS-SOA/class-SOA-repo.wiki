@@ -6,4 +6,4 @@ file '_Sidebar.md' => md_files do
   GithubWikiTOC.write_side_bar
 end
 
-task :sidebar => '_Sidebar.md'
+task :default => '_Sidebar.md'
