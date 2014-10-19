@@ -24,6 +24,10 @@
 ### Rakefile for testing
 - [rake/testtask](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
 
+### Continuous Integration
+- Travis-CI
+  - [Allowed Failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures/)
+
 ### System Testing
 [Watir](http://watir.com)
 - [Watir WebDriver](http://watirwebdriver.com)
@@ -31,7 +35,3 @@
 [Watir+Nokogiri]
 - [Using Watir with Nokogiri](http://zeljkofilipin.com/watir-nokogiri/)
 - [Watir-Nokogiri gem](http://jkotests.wordpress.com/2013/08/21/watir-nokogiri-gem-published/)
-
-### Continuous Integration
-- Travis-CI
-  - [Allowed Failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures/)
