@@ -2,9 +2,9 @@
 # Regular Expressions (regex)
 
 ##Tools:
-- [Regex101](http://regex101.com)
+- [Regex101 - shows captured regions](http://regex101.com)
 - [Debuggex - visualizations](https://www.debuggex.com/)
-- [RegExr - groupings](http://www.regexr.com/)
+- [Rubular - follows Ruby syntax](http://rubular.com)
 
 ##Example Regexs:
 - Citations (similar to MISQ/ISR format):
