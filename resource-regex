@@ -6,8 +6,8 @@
 - [Debuggex - visualizations](https://www.debuggex.com/)
 - [RegExr - groupings](http://www.regexr.com/)
 
-##Regexs:
-- Citations:
+##Example Regexs:
+- Citations (similar to MISQ/ISR format):
 ```ruby
     cite_match = %r{
       (

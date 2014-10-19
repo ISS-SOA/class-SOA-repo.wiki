@@ -1,6 +1,6 @@
 # Command Line Tools
 
-## Rake
+## Rake Introduction
 - [Using Rake to Automate Tasks](http://www.stuartellis.eu/articles/rake/#running-rake)
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
