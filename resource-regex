@@ -1,0 +1,20 @@
+
+# Regular Expressions (regex)
+
+##Tools:
+- [Regex101](http://regex101.com)
+- [Debuggex - visualizations](https://www.debuggex.com/)
+- [RegExr - groupings](http://www.regexr.com/)
+
+##Regexs:
+- Citations:
+```ruby
+    cite_match = %r{
+      (
+        ((O[\'\’])?[A-zö]+){1}                                # first author
+        ([ ]and[ ]((O[\'\’])?[A-zö]+) | ([ ]et[ ]al.){1})?    # others
+        ([\'\’]s|(s[\'\’])?)?                                 # possessive form
+        [ ][\(]?[1-2][0-9]{3}[a-z]?[,\)\;]                    # year
+      )}x
+    end
+```
