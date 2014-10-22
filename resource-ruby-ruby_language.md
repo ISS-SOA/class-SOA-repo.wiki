@@ -107,14 +107,16 @@ Types of offenses:
   - [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
 ## Creating Ruby Gems
-- [Make your own gem (rubygems.com)](http://guides.rubygems.org/make-your-own-gem/)
-- [Idiomatic Gem structure](http://timelessrepo.com/making-ruby-gems)
-- [Using Bundler with Rubygem gemspecs](http://bundler.io/v1.6/rubygems.html)
-    - how to update your gem
-- [Good practices for gem dependencies and versioning ](http://guides.rubygems.org/patterns/)
-- [Semantic Versioning](http://semver.org/)
-- [Running your gem in irb/pry using `bundle console`](http://rakeroutes.com/blog/lets-write-a-gem-part-two/)
-    - [Making `bundle console` use pry instead of irb](http://bundler.io/v1.6/bundle_console.html)
+- Essentials:
+  - [Make your own gem (rubygems.com)](http://guides.rubygems.org/make-your-own-gem/)
+  - [Idiomatic Gem structure](http://timelessrepo.com/making-ruby-gems)
+  - [Using Bundler with Rubygem gemspecs](http://bundler.io/v1.6/rubygems.html)
+      - how to update your gem
+  - [Good practices for gem dependencies and versioning ](http://guides.rubygems.org/patterns/)
+  - [Semantic Versioning](http://semver.org/)
+- Extra
+  - [Running your gem in irb/pry using `bundle console`](http://rakeroutes.com/blog/lets-write-a-gem-part-two/)
+      - [Making `bundle console` use pry instead of irb](http://bundler.io/v1.6/bundle_console.html)
 
 ## Web Services
 [Sinatra Microframework](resource-ruby-sinatra)
