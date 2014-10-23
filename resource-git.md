@@ -115,10 +115,11 @@ Undo all changes since last commit:
   - http://fredkschott.com/post/2014/02/git-log-is-so-2005/
 
   - git log alias:
-
+```sh
       [alias]
       l = log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
       lh = !git l | head
+```
 
 - [git aware bash prompt](https://github.com/magicmonty/bash-git-prompt)
 
