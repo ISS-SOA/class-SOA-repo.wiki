@@ -91,7 +91,7 @@ Undo all changes since last commit:
 ## Branching
 
 ### Basic Branching
-
+-
 ### Advanced Branching
 - [Move uncommitted changes to a new branch](https://stackoverflow.com/questions/1394797/move-existing-uncommited-work-to-a-new-branch-in-git)
 
@@ -101,10 +101,19 @@ Undo all changes since last commit:
     git branch -m master old_master
     git checkout -b master 2dfdcdd
 
-## Git Flow Branching Model
-- [suggested github branching model to work with stable/hotfix/master/feature/bug](https://gist.github.com/digitaljhelms/4287848)
-- [more complex branching model](http://nvie.com/posts/a-successful-git-branching-model/)
-- [give branches longer descriptions](https://stackoverflow.com/questions/2108405/branch-descriptions-in-git/8858853#8858853)
+## Gitflow: Git Branching Workflow
+- [Overview of Workflow Models](https://www.atlassian.com/git/tutorials/comparing-workflows)
+  - Centralized Branching (aka SVN Model)
+  - Feature Branch Workflow
+  - Git Workflow (See Vincent Driessen's Branching Model below)
+  - Forking Workflow
+
+- Vincent Driessen's Branching Model (gitflow)
+  - [Original article by nvie](http://nvie.com/posts/a-successful-git-branching-model/)
+  - [Git Workflow Model (same as overview article above)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+- git-flow automated scripts
+  - [Using git-flow to automate your git branching workflow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+  - [git-completion and git-flow-completion scripts](https://github.com/bobthecow/git-flow-completion)
 
 ## Git visualization
 - Git GUI+visualizers
