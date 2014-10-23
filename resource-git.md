@@ -113,7 +113,8 @@ Undo all changes since last commit:
   - [Git Workflow Model (same as overview article above)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - git-flow automated scripts
   - [Overview: Using git-flow to automate your git branching workflow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
-  - [git-completion and git-flow-completion scripts](https://github.com/bobthecow/git-flow-completion)
+  - [git-flow script](https://github.com/nvie/gitflow)
+  - [autocompletion: git-completion and git-flow-completion scripts](https://github.com/bobthecow/git-flow-completion)
 
 ## Git visualization
 - Git GUI+visualizers
