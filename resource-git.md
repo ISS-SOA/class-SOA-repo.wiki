@@ -101,7 +101,7 @@ Undo all changes since last commit:
     git branch -m master old_master
     git checkout -b master 2dfdcdd
 
-## Git branching model (see ~/Dropbox/TEMP/gittest and newgittest for examples)
+## Git Flow Branching Model
 - [suggested github branching model to work with stable/hotfix/master/feature/bug](https://gist.github.com/digitaljhelms/4287848)
 - [more complex branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [give branches longer descriptions](https://stackoverflow.com/questions/2108405/branch-descriptions-in-git/8858853#8858853)
@@ -111,14 +111,14 @@ Undo all changes since last commit:
   http://git-scm.com/downloads/gui
 
 - Git log visualization commands
-  http://danlynn.org/home/2012/4/30/git-branch-visualization-on-command-line.html
-  http://fredkschott.com/post/2014/02/git-log-is-so-2005/
+  - http://danlynn.org/home/2012/4/30/git-branch-visualization-on-command-line.html
+  - http://fredkschott.com/post/2014/02/git-log-is-so-2005/
 
-git log commands:
+  - git log alias:
 
-      git log --all --graph
-      git log --all --oneline --graph --color
-      git log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
+      [alias]
+      l = log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
+      lh = !git l | head
 
 - [git aware bash prompt](https://github.com/magicmonty/bash-git-prompt)
 
