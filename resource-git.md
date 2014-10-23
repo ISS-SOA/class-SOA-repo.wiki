@@ -112,7 +112,7 @@ Undo all changes since last commit:
   - [Original article by nvie](http://nvie.com/posts/a-successful-git-branching-model/)
   - [Git Workflow Model (same as overview article above)](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - git-flow automated scripts
-  - [Using git-flow to automate your git branching workflow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+  - [Overview: Using git-flow to automate your git branching workflow](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
   - [git-completion and git-flow-completion scripts](https://github.com/bobthecow/git-flow-completion)
 
 ## Git visualization
