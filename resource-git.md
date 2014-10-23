@@ -114,7 +114,7 @@ Undo all changes since last commit:
   - http://danlynn.org/home/2012/4/30/git-branch-visualization-on-command-line.html
   - http://fredkschott.com/post/2014/02/git-log-is-so-2005/
 
-  - git log alias:
+  - Git visualization alias. Put the following lines in `~/.gitconfig`:
 ```sh
       [alias]
       l = log --all --graph --pretty=format:'%C(yellow)%h%Creset%C(blue)%d%Creset %C(white bold)%s%Creset %C(white dim)(by %an %ar)%Creset' --all
