@@ -27,10 +27,11 @@
 ### Continuous Integration
 - [Intro Essay to CI (Martin Fowler)](http://www.martinfowler.com/articles/continuousIntegration.html)
 - [Travis-CI](https://travis-ci.org)
-  - [Getting started](http://docs.travis-ci.com/user/getting-started/)
-  - [Build configuration](http://docs.travis-ci.com/user/build-configuration/)
+  - [Getting started](http://docs.travis-ci.com/user/getting-started/)
+  - [Configuring a Ruby project](http://docs.travis-ci.com/user/languages/ruby/)
+  - [Build configuration](http://docs.travis-ci.com/user/build-configuration/)
   - [White lists and black lists](http://docs.travis-ci.com/user/build-configuration/#White--or-blacklisting-branches)
-  - [Allowed failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures/)
+  - [Allowed failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures)
 
 ### System Testing
 [Watir](http://watir.com)
