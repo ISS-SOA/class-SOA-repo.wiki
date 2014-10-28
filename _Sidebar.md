@@ -21,6 +21,7 @@
   - [[ SSH Keys | resource SSH_keys ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]
+  - [[ Heroku | service heroku ]]
 - SOA
   - [[ Architecture | SOA architecture ]]
   - [[ Class Overview | SOA class_overview ]]

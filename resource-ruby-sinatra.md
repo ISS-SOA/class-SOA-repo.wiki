@@ -1,14 +1,10 @@
 # Sinatra DSL Resources
 
-## Basic Sinatra Apps
-### Introduction to Sinatra apps
+## Introduction to Sinatra apps
 - [Sinatra Introduction](http://www.sinatrarb.com/intro.html)
   - Getting Started
   - Using Sessions
   - etc.
-### Setting up Heroku
-- [Setting up Heroku for Ruby services](https://devcenter.heroku.com/articles/getting-started-with-ruby#set-up)
-
 
 ## Running Sinatra Apps
 - Classic style (avoid)
