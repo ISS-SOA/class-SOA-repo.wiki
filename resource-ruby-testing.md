@@ -20,6 +20,11 @@
 ### Minitest & Sinatra
 - [Sinatra Recipes - Minitest](http://recipes.sinatrarb.com/p/testing/minitest)
 - [Mini MiniTest Tutorial](http://www.millwoodonline.co.uk/blog/mini-minitest-tutorial)
+- [Why Sinatra's Halt is Awesome](http://myronmars.to/n/dev-blog/2012/01/why-sinatras-halt-is-awesome)
+- [Rack::Response::Helpers](http://www.rubydoc.info/github/rack/rack/Rack/Response/Helpers)
+  - .ok?
+  - .not_found?
+  - .bad_request?
 
 ### Rakefile for testing
 - [rake/testtask](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
