@@ -1,12 +1,12 @@
 
-# Regular Expressions (regex)
+## Regular Expressions (regex)
 
-##Tools:
+###Tools:
 - [Regex101 - shows captured regions](http://regex101.com)
 - [Debuggex - visualizations](https://www.debuggex.com/)
 - [Rubular - follows Ruby syntax](http://rubular.com)
 
-##Example Regexs:
+###Example Regexs:
 - Citations (similar to MISQ/ISR format):
 ```ruby
     cite_match = %r{

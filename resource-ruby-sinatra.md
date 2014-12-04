@@ -5,6 +5,9 @@
   - Getting Started
   - Using Sessions
   - etc.
+- Sinatra Tutorials
+  - [WebGuesser](http://tutorials.jumpstartlab.com/projects/web_guesser.html)
+  - [IdeaBox](http://tutorials.jumpstartlab.com/projects/web_guesser.html)
 
 ## Running Sinatra Apps
 - Classic style (avoid)
@@ -24,6 +27,12 @@
 
 ## Handling JSON with Sinatra
 - [How to: Return JSON from Sinatra](http://nathanhoad.net/how-to-return-json-from-sinatra)
+
+## Creating and Joining URLs
+- [URI module (1.9.3)](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/uri/rdoc/URI.html)
+
+## Web Servers
+- [Getting Rackup to use Thin instead of WEBrick](http://stackoverflow.com/questions/7668181/rackup-to-use-thin-instead-of-webrick)
 
 ## Dashboards
 - [Dashing Sinatra App]()

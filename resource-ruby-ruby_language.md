@@ -1,7 +1,10 @@
 # Ruby Language Resources
 
 ## Ruby Intro & Resources
-[Awesome Ruby - collection of Ruby libraries, tools, frameworks and software](https://github.com/markets/awesome-ruby)
+- [Ruby Tutorials](http://tutorials.jumpstartlab.com)
+  - [Ruby in 100 Minutes](http://tutorials.jumpstartlab.com/projects/ruby_in_100_minutes.html)
+    - Ruby syntax basics (no OOP)
+- [Awesome Ruby - collection of Ruby libraries, tools, frameworks and software](https://github.com/markets/awesome-ruby)
 
 ## Setting up Ruby
 
