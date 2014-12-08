@@ -136,6 +136,9 @@ Undo all changes since last commit:
 ## Fork and Pull model of collaboration:
   http://www.pontikis.net/blog/how-to-collaborate-on-github-open-source-projects
 
+## Forking
+- [How to fork your own repo in Github](http://kroltech.com/2014/01/quick-tip-how-to-fork-your-own-repo-in-github/#.VIQ3e4fWpGI)
+
 ## Common problems
     - Asking for password every time / different protocols
       https://gist.github.com/grawity/4392747

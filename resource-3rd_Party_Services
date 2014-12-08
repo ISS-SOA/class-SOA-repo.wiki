@@ -2,7 +2,7 @@
 
 ###Handling Credentials
 - [Credential Management - Part 1](http://ruby.awsblog.com/post/Tx15SMGKHNB9N28/Credential-Management-Part-1)
-  - Passing AWS Credentials
+  - Passing AWS Credentials: AWS.Config (also, in YAML file) vs. ENV
   - How to use YAML file for credentials
 - [Rotating Credentials (Credential Management Part 2)](http://ruby.awsblog.com/post/Tx35QRZY7CXICB3/Rotating-Credentials-Credential-Management-Part-2)
 - [Custom Credential Providers (Credential Management Part 3)](http://ruby.awsblog.com/post/Tx3L58EAYE99LDK/Credential-Providers-Credential-Management-Part-3)
