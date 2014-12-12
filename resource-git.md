@@ -1,17 +1,17 @@
 # Version Control using Git and Github
 
-## Learning Git
-### Git Introduction, Tutorials, References
-- (basic) [Gitimmersion.com](http://gitimmersion.com)
-- (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
+### How Git Works
+- (advanced) [A Hacker’s Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git)
+- (advanced) [How Git Works](http://slidetocode.com/2013/08/25/how-git-works)
 
 ### Git References
 - [Git-SCM Documentation](http://git-scm.com/doc)
 - [Git Reference](http://gitref.org/)
 
-### How Git Works
-- (advanced) [A Hacker’s Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git)
-- (advanced) [How Git Works](http://slidetocode.com/2013/08/25/how-git-works)
+## Basic Git Introduction
+### Git Introduction, Tutorials, References
+- (basic) [Gitimmersion.com](http://gitimmersion.com)
+- (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
 
 ## Git Commands
 
@@ -45,14 +45,6 @@ Add anything extra to your last commit
 ### Git Push
 - (adv) [Pushing all branches to github](https://stackoverflow.com/questions/1914579/set-up-git-to-pull-and-push-all-branches)
 
-### Git Merge
-- [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
-- [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
-
-### Git Rebase
-- [git-scm: Git Rebasing (vs. merging)](http://git-scm.com/book/en/Git-Branching-Rebasing)
-- [How to Rebase a Pull Request](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
-
 ### Git Delete
 Deleting local branch:
 
@@ -63,10 +55,19 @@ Deleting remote branch:
     git push --delete origin <merged_branch>
 
 
-## Git Tagging
+## Merging Commits
+### Debate: Merge or Rebase?
+- [Different Merge Strategies: explicit, rebase, fast-forward, squash](https://developer.atlassian.com/blog/2014/12/pull-request-merge-strategies-the-great-debate/)
+- [Git team workflows: merge or rebase?](https://www.atlassian.com/git/articles/git-team-workflows-merge-or-rebase/)
+
+### git merge
+- [Git Merge (Atlassian) -- covers no-ff option](https://www.atlassian.com/git/tutorial/git-branches#!merge)
+- [conflicts in merge](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line)
+### git rebase
+- [git-scm: Git Rebasing (vs. merging)](http://git-scm.com/book/en/Git-Branching-Rebasing)
+- [How to Rebase a Pull Request](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request)
+### git tag
 - [Tagging basics (git-scm.com)](http://git-scm.com/book/en/Git-Basics-Tagging)
-
-
 
 ## Setting up Git
 
