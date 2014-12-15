@@ -1,6 +1,8 @@
 # Providing and Consuming RESTful APIs for Ruby
 
 ## RESTful API Overview
+- [Web API Design: Crafting Interfaces that Developers Love](https://pages.apigee.com/rs/apigee/images/api-design-ebook-2012-03.pdf)
+  - Great intro read
 - [REST, Hypermedia & HATEOAS](http://www.django-rest-framework.org/topics/rest-hypermedia-hateoas)
 
 ## JSON APIs
