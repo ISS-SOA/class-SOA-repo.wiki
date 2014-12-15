@@ -11,6 +11,8 @@
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Heroku | resource heroku ]]
+  - [[ Message Queues | resource message_queues ]]
+  - [[ Regex | resource regex ]]
   - Ruby
     - [[ HTTP | resource ruby HTTP ]]
     - [[ Project Management | resource ruby project_management ]]
