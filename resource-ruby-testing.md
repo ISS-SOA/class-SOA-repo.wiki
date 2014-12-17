@@ -38,6 +38,9 @@
   - [White lists and black lists](http://docs.travis-ci.com/user/build-configuration/#White--or-blacklisting-branches)
   - [Allowed failures](http://improveandrepeat.com/2014/01/travis-ci-and-allowed-failures)
 
+### Mocking and Stubbing
+- [Library for stubbing and setting expectations on HTTP requests in Ruby](https://github.com/bblimke/webmock)
+
 ### System Testing
 [Watir](http://watir.com)
 - [Watir WebDriver](http://watirwebdriver.com)

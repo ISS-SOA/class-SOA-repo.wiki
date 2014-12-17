@@ -12,7 +12,10 @@ using Amazon's SQS and SNS services.
 - [Amazon SQS to the Rescue](http://www.pablocantero.com/blog/2014/11/29/sqs-to-the-rescue/)
 
 ### Push Subscription: Amazon SNS
-- [Creating HTTP endpoints for SNS](http://tech.xogroupinc.com/post/79166302844/creating-sns-subscription-endpoints-with-ruby-on)
+- (full specification from Amazon) [Sending Amazon SNS Messages to HTTP/HTTPS Endpoints](http://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html)
+- (subscription confirmation in Ruby) [Creating HTTP endpoints for SNS](http://tech.xogroupinc.com/post/79166302844/creating-sns-subscription-endpoints-with-ruby-on)
+- (full example in Ruby)[SnsPlay Web Service - SNS Subscriber](https://github.com/ISS-SOA/sns_play)
+  - [Publisher demo code](https://github.com/ISS-SOA/sns_play/blob/master/demo_sns_pub.rb)
 
 ### Pub/Sub Model: SQS+SNS
 - [Propono: Pub/Sub for Ruby](http://www.sitepoint.com/propono-pubsub-ruby/)
