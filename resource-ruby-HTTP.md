@@ -15,3 +15,7 @@ Parsing HTML/CSS DOMs
 
 Advanced:
 - [Nokogiri as a command-line tool](https://robm.me.uk/ruby/2014/01/06/nokogiri-command-line.html)
+
+### Oga
+- [OGA Homepage](https://github.com/yorickpeterse/oga)
+- [Differences between Nokogiri and Oga](http://code.yorickpeterse.com/oga/latest/file.migrating_from_nokogiri.html)

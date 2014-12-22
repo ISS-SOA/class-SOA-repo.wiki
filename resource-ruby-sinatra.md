@@ -8,6 +8,7 @@
 - Sinatra Tutorials
   - [WebGuesser](http://tutorials.jumpstartlab.com/projects/web_guesser.html)
   - [IdeaBox](http://tutorials.jumpstartlab.com/projects/web_guesser.html)
+- [What is Rack?](http://www.whynot.io/ruby/what-is-rack-in-ruby/)
 
 ## Running Sinatra Apps
 - Classic style (avoid)

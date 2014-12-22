@@ -4,6 +4,7 @@
 - [Using Rake to Automate Tasks](http://www.stuartellis.eu/articles/rake/#running-rake)
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
+- [Rake for Data Science Workflow](http://willschenk.com/using-rake-for-dataflow-programming-and-data-science/#tasks-defined-as-rules)
 
 ## Bundler
 - [Why do we need bundler?](http://bundler.io/rationale.html)
