@@ -10,6 +10,8 @@ using Amazon's SQS and SNS services.
 
 ### Pull Subscription: Amazon SQS
 - [Amazon SQS to the Rescue](http://www.pablocantero.com/blog/2014/11/29/sqs-to-the-rescue/)
+- [SQS Message Lifecycle](http://www.slideshare.net/sandipkchaudhari/sqs-and-loose-coupling-presentation)
+  - see slides 5-14
 
 ### Push Subscription: Amazon SNS
 - (full specification from Amazon) [Sending Amazon SNS Messages to HTTP/HTTPS Endpoints](http://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html)
@@ -19,3 +21,12 @@ using Amazon's SQS and SNS services.
 
 ### Pub/Sub Model: SQS+SNS
 - [Propono: Pub/Sub for Ruby](http://www.sitepoint.com/propono-pubsub-ruby/)
+
+### Asynchronous Web Services
+- [Overview of Asynchronous Web Services (JAX-WS  Specification)](http://docs.oracle.com/cd/E14571_01/web.1111/e15184/asynch.htm#WSCPT137)
+
+### Asynchronous Architectures
+- [Developing Asynchronous Web Services](http://docs.oracle.com/cd/E14571_01/web.1111/e15184/asynch.htm#WSCPT136)
+
+### Local Queues and Workers in Ruby
+- [Message Queueing in Ruby](http://www.slideshare.net/skyfallsin/message-queues-in-ruby-an-overview)
