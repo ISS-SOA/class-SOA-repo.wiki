@@ -32,8 +32,9 @@
 ## Creating and Joining URLs
 - [URI module (1.9.3)](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/uri/rdoc/URI.html)
 
-## Web Servers
+## Web Servers and Performance
 - [Getting Rackup to use Thin instead of WEBrick](http://stackoverflow.com/questions/7668181/rackup-to-use-thin-instead-of-webrick)
+- [Heroku and Unicorn: How to Get a 4x Performance Boost](http://blog.codeship.com/heroku-unicorn/)
 
 ## Dashboards
 - [Dashing Sinatra App]()
