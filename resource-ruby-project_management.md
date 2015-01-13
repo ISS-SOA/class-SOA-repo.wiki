@@ -5,6 +5,7 @@
 - [Using the Rake Build Language](http://martinfowler.com/articles/rake.html)
 - [Rake Tutorial](http://jasonseifer.com/2010/04/06/rake-tutorial)
 - [Rake for Data Science Workflow](http://willschenk.com/using-rake-for-dataflow-programming-and-data-science/#tasks-defined-as-rules)
+- [Pass command line arguments to rake tasks](http://stackoverflow.com/questions/825748/how-do-i-pass-command-line-arguments-to-a-rake-task)
 
 ## Bundler
 - [Why do we need bundler?](http://bundler.io/rationale.html)

@@ -21,6 +21,7 @@
     - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
   - [[ SSH Keys | resource SSH_keys ]]
+  - [[ Web Cache | resource web_cache ]]
 - Service
   - [[ Google Analytics | service google_analytics ]]
   - [[ Heroku | service heroku ]]
