@@ -22,3 +22,4 @@
 - restart heroku: heroku restart        # do this from the sinatra app's root directory
 - migration:  heroku run rake db:migrate
 - check for logging errors:  heroku logs
+- [Recompile Heroku Slug Without Push](http://stackoverflow.com/questions/9713183/recompile-heroku-slug-without-push-or-config-change)

@@ -30,3 +30,6 @@ using Amazon's SQS and SNS services.
 
 ### Local Queues and Workers in Ruby
 - [Message Queueing in Ruby](http://www.slideshare.net/skyfallsin/message-queues-in-ruby-an-overview)
+
+### Ruby Workers
+- [Scheduled Jobs and Custom Clock Processes in Ruby with Clockwork (+Heroku)](https://devcenter.heroku.com/articles/clock-processes-ruby)

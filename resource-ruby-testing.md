@@ -48,3 +48,6 @@
 [Watir+Nokogiri]
 - [Using Watir with Nokogiri](http://zeljkofilipin.com/watir-nokogiri/)
 - [Watir-Nokogiri gem](http://jkotests.wordpress.com/2013/08/21/watir-nokogiri-gem-published/)
+
+### API Playback Testing
+- [How to Test External APIs (Using VCR)](http://blog.carbonfive.com/2012/03/18/how-to-test-external-apis/)

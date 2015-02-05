@@ -20,6 +20,7 @@
     - [[ Ruby Language | resource ruby ruby_language ]]
     - [[ Sinatra | resource ruby sinatra ]]
     - [[ Testing | resource ruby testing ]]
+    - [[ Tools And Libraries | resource ruby tools_and_libraries ]]
   - [[ SSH Keys | resource SSH_keys ]]
   - [[ Web Cache | resource web_cache ]]
 - Service
