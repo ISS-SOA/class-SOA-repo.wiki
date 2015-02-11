@@ -15,13 +15,16 @@
 - Rackup
 - [Shotgun](http://recipes.sinatrarb.com/p/development/shotgun)
 
-### HAML and Layouts
+## HAML and Layouts
 - [An Introduction to Haml and Sinatra](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
   - Tutorial for learning Haml+Sinatra (classic app style)
   - layouts and views
 - [Layouts: Blacklisting/Whitelisting](https://stackoverflow.com/questions/17100942/how-to-not-include-layout-haml-in-sinatra-app)
 - [Forms in Haml](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
 - [Dynamically Creating Tables in HAML](https://stackoverflow.com/questions/5521757/how-do-i-create-a-table-using-loops-and-haml-with-ruby)
+
+## Necessary Extensions
+- [Flash messages for notices and errors](http://code.tutsplus.com/tutorials/singing-with-sinatra-the-encore--net-19364)
 
 ## Web APIs
 - [Building a robust JSON API client with Ruby](http://www.binpress.com/tutorial/ruby-tutorial-building-a-robust-json-api-client/140)
@@ -36,10 +39,7 @@
 - [Getting Rackup to use Thin instead of WEBrick](http://stackoverflow.com/questions/7668181/rackup-to-use-thin-instead-of-webrick)
 - [Heroku and Unicorn: How to Get a 4x Performance Boost](http://blog.codeship.com/heroku-unicorn/)
 
-## Dashboards
-- [Dashing Sinatra App]()
-
-### IFrames and embedding external webpages
+## IFrames and embedding external webpages
 - [How To Enable IFrame Support on Heroku with Ruby on Rails and Sinatra](http://www.seanbehan.com/how-to-enable-iframe-support-on-heroku-with-ruby-on-rails-and-sinatra)
 
 ## Authentication+Authorization
@@ -48,12 +48,5 @@
   - [Wiring up Warden & Sinatra](http://mikeebert.tumblr.com/post/27097231613/wiring-up-warden-sinatra)
 - [sinatra-warden gem](https://github.com/jsmestad/sinatra_warden)
 
-## Extensions
-- Menu interface
-  - [simple-navigation](https://github.com/codeplant/simple-navigation)
-  - [sinatra-simple-navigation](https://github.com/codeplant/sinatra-simple-navigation)
-
-## Larger Sinatra Apps
-
-### Handlers and Libraries
+## Handlers and Libraries
 - [Architecture for a modular, component-based Sinatra Application (StackOverflow)](https://stackoverflow.com/questions/7275458/architecture-for-a-modular-component-based-sinatra-application)

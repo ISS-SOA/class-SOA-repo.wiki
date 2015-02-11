@@ -11,6 +11,9 @@
   - [[ General | resource general ]]
   - [[ Git | resource git ]]
   - [[ Heroku | resource heroku ]]
+  - HTML
+    - [[ Bootstrap | resource HTML Bootstrap ]]
+    - [[ HAML | resource HTML HAML ]]
   - [[ Message Queues | resource message_queues ]]
   - [[ Regex | resource regex ]]
   - Ruby
