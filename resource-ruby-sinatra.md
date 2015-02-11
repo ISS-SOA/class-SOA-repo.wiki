@@ -13,7 +13,7 @@
 ## Running Sinatra Apps
 - Classic style (avoid)
 - Rackup
-- [Shotgun](http://recipes.sinatrarb.com/p/development/shotgun)
+- [Automatically reloading and rerunning an app](http://www.sinatrarb.com/faq.html#reloading)
 
 ## HAML and Layouts
 - [An Introduction to Haml and Sinatra](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
@@ -23,7 +23,13 @@
 - [Forms in Haml](http://blog.maxaller.name/2010/01/a-brief-introduction-to-ruby-sinatra-and-haml/)
 - [Dynamically Creating Tables in HAML](https://stackoverflow.com/questions/5521757/how-do-i-create-a-table-using-loops-and-haml-with-ruby)
 
-## Necessary Extensions
+## Session Variables
+- [Intro to Sinatra sessions](http://www.sinatrarb.com/intro.html#Using%20Sessions)
+- [Storing sessions in cookie vs. memory pool](http://stackoverflow.com/questions/13573968/using-racksessionpool-over-racksessioncookie)
+- [Setting secret token for cookie-based sessions](http://stackoverflow.com/questions/14837255/using-a-secret-for-cookies-stored-with-racksessionpool)
+- [Storing in memcache](https://github.com/mperham/dalli/issues/143)
+
+## Flash Messages
 - [Flash messages for notices and errors](http://code.tutsplus.com/tutorials/singing-with-sinatra-the-encore--net-19364)
 
 ## Web APIs
