@@ -1,4 +1,5 @@
 require './helpers/wikitoc'
+require 'markdown_proofer'
 
 md_files = FileList['*.md'].exclude(/^_/)
 
@@ -6,4 +7,10 @@ file '_Sidebar.md' => md_files do
   GithubWikiTOC.write_side_bar
 end
 
-task :default => '_Sidebar.md'
+task :sidebar => '_Sidebar.md'
+
+task :test do
+  MarkdownProofer::RakeTask.run
+end
+
+task default: [:sidebar, :test]
