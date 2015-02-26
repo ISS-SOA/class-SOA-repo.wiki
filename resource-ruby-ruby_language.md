@@ -121,8 +121,6 @@ Types of offenses:
   - [Running your gem in irb/pry using `bundle console`](http://rakeroutes.com/blog/lets-write-a-gem-part-two/)
       - [Making `bundle console` use pry instead of irb](http://bundler.io/v1.6/bundle_console.html)
 
-
-
 ## Support for other languages
 
 ### Javascript interpreter for Ruby
@@ -132,15 +130,20 @@ Types of offenses:
 - [Ruby/Python (gem)](http://www.goto.info.waseda.ac.jp/~fukusima/ruby/python/doc/index.html)
 
 ### R Support
-Use rinruby gem to use preinstalled R in Ruby script. Uses pipes/sockets to communicate with R.
-
-####-R Plots
-- [Disabling interactive mode in R](http://hfeild-software.blogspot.tw/2013/01/rinruby-woes.html)
-
-####-Installing R on Heroku
-- [heroku-buildpack-r Sinatra example](https://github.com/virtualstaticvoid/heroku-buildpack-r/tree/master/test/ruby)
+- Use rinruby gem to use preinstalled R in Ruby script. Uses pipes/sockets to communicate with R.
+-R Plots
+  - [Disabling interactive mode in R](http://hfeild-software.blogspot.tw/2013/01/rinruby-woes.html)
+-Installing R on Heroku
+  - [heroku-buildpack-r Sinatra example](https://github.com/virtualstaticvoid/heroku-buildpack-r/tree/master/test/ruby)
 
 ## Advanced
+
+### ActiveSupport
+- Best reasons to use ActiveSupport
+  - [ActiveSupport: Thanks, Try, Tap](http://www.zhubert.com/blog/2013/05/16/rails-source-activesupport-part-6/)
+  - [Some Ways ActiveSupport Helps Ruby Developers](http://www.sitepoint.com/ways-activesupport-helps-ruby-developers/)
+- (WARNING) Don't use ActiveSupport in Gems
+  - [ActiveSupport Considered Harmful](http://hayesdavis.net/2010/07/26/activesupport-considered-harmful/)
 
 ### Multi-threading
 - [Multithreading and Race Conditions](http://carol-nichols.com/2014/07/14/ruby-rust-concurrency/)

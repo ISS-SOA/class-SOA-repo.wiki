@@ -10,7 +10,7 @@ end
 task :sidebar => '_Sidebar.md'
 
 task :test do
-  MarkdownProofer::RakeTask.run
+  MarkdownProofer::RakeTask.run(html_proofer: {ssl_verifypeer: false})
 end
 
 task default: [:sidebar, :test]

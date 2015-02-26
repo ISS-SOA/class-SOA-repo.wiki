@@ -4,7 +4,7 @@
 - [Awesome Ruby](http://awesome-ruby.com): A collection of awesome Ruby libraries, tools, frameworks and software. The essential Ruby to build modern Apps and Web Apps.
 
 ## Web Services
-- [Sinatra Microframework](resource-ruby-sinatra)
+- [[Sinatra Microframework | resource ruby sinatra]]
 - [Padrino](http://www.padrinorb.com): framework built upon Sinatra
 
 ## Uploading Files
