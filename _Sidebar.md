@@ -5,7 +5,9 @@
 -->
 - [[ Home | Home ]]
 - Reference
+  - [[ Elixir | reference elixir ]]
   - [[ Java | reference java ]]
+  - [[ Javascript | reference javascript ]]
   - [[ Python | reference python ]]
 - Resource
   - [[ General | resource general ]]
@@ -27,7 +29,8 @@
   - [[ SSH Keys | resource SSH_keys ]]
   - [[ Web Cache | resource web_cache ]]
 - Service
-  - [[ Google Analytics | service google_analytics ]]
+  - [[ Analytics And Visualization | service analytics_and_visualization ]]
+  - [[ AWS DynamoDB | service AWS_DynamoDB ]]
   - [[ Heroku | service heroku ]]
 - SOA
   - [[ Architecture | SOA architecture ]]

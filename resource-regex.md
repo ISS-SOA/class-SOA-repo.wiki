@@ -5,6 +5,7 @@
 - [Regex101 - shows captured regions](http://regex101.com)
 - [Debuggex - visualizations](https://www.debuggex.com/)
 - [Rubular - follows Ruby syntax](http://rubular.com)
+- [Reverse Regex: getting examples for a regex](https://github.com/tom-lord/regexp-examples)
 
 ###Example Regexs:
 - Citations (similar to MISQ/ISR format):

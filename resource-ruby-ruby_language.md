@@ -67,6 +67,7 @@ List all the Ruby versions in RVM, and check the current version:
 
 ### RVM for ruby language version control
 - [reclaim ownership of rvm/gems director](https://stackoverflow.com/questions/3853489/installing-gems-using-rvm)
+- [Migrating gemsets from one ruby version to another using RVM](https://rvm.io/rubies/upgrading)
 
 ## Ruby Primers
 - [Ruby Learning](http://rubylearning.com/satishtalim/tutorial.html)
@@ -140,6 +141,7 @@ Types of offenses:
 
 ### ActiveSupport
 - Best reasons to use ActiveSupport
+  - [My favorite ActiveSupport features](http://blog.arkency.com/2015/02/my-favorite-activesupport-features/)
   - [ActiveSupport: Thanks, Try, Tap](http://www.zhubert.com/blog/2013/05/16/rails-source-activesupport-part-6/)
   - [Some Ways ActiveSupport Helps Ruby Developers](http://www.sitepoint.com/ways-activesupport-helps-ruby-developers/)
 - (WARNING) Don't use ActiveSupport in Gems

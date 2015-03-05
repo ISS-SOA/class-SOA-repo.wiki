@@ -20,12 +20,6 @@
 - [CarrierWave-Direct gem](https://github.com/dwilkie/carrierwave_direct)
   - uses [Resque](https://github.com/resque/resque), which uses Redis
 
-## Data Visualzation Gems
-[google_visualr](https://github.com/winston/google_visualr)
-## ChartKick
-- [ChartKick](http://chartkick.com)
-- See ossdev/sandbox/chart_example/
-
 ## Mutations/Mutant
 ###Mutant:
 - [Mutant Gem](https://github.com/mbj/mutant)
