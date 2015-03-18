@@ -19,6 +19,7 @@
   - [[ Message Queues | resource message_queues ]]
   - [[ Regex | resource regex ]]
   - Ruby
+    - [[ Best Practices | resource ruby best_practices ]]
     - [[ HTTP | resource ruby HTTP ]]
     - [[ Project Management | resource ruby project_management ]]
     - [[ RESTful API | resource ruby RESTful_API ]]

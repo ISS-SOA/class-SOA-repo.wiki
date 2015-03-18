@@ -27,7 +27,9 @@
 - [Intro to Sinatra sessions](http://www.sinatrarb.com/intro.html#Using%20Sessions)
 - [Storing sessions in cookie vs. memory pool](http://stackoverflow.com/questions/13573968/using-racksessionpool-over-racksessioncookie)
 - [Setting secret token for cookie-based sessions](http://stackoverflow.com/questions/14837255/using-a-secret-for-cookies-stored-with-racksessionpool)
-- [Storing in memcache](https://github.com/mperham/dalli/issues/143)
+- Memcache and session vars
+  - [Storing in memcache](https://github.com/mperham/dalli/issues/143)
+  - [How to use memcache server for storing Rack sessions](http://stackoverflow.com/questions/12786976/how-to-specify-memcache-server-to-racksessionmemcache)
 
 ## Flash Messages
 - [Flash messages for notices and errors](http://code.tutsplus.com/tutorials/singing-with-sinatra-the-encore--net-19364)
