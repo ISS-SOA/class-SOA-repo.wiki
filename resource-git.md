@@ -117,6 +117,7 @@ Undo all changes since last commit:
   - [git-flow script](https://github.com/nvie/gitflow)
   - [autocompletion: git-completion and git-flow-completion scripts](https://github.com/bobthecow/git-flow-completion)
 ### Github Flow
+- [Github Flow (Github Guide)](https://guides.github.com/introduction/flow/)
 - [Github Flow vs Gitflow](http://scottchacon.com/2011/08/31/github-flow.html)
 
 ## Git visualization
