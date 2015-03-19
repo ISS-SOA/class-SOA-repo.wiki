@@ -11,7 +11,7 @@
   - [[ Python | reference python ]]
 - Resource
   - [[ General | resource general ]]
-  - [[ Git | resource git ]]
+  - [[ Git Commands | resource git_commands ]]
   - [[ Heroku | resource heroku ]]
   - HTML
     - [[ Bootstrap | resource HTML Bootstrap ]]
