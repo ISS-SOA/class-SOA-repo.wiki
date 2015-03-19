@@ -13,7 +13,7 @@
   - [[ General | resource general ]]
   - Git
     - [[ Git Commands | resource git git_commands ]]
-    - [[ Git Workflow Strategies | resource git git_workflow_strategies ]]
+    - [[ Git Workflow | resource git git_workflow ]]
   - [[ Heroku | resource heroku ]]
   - HTML
     - [[ Bootstrap | resource HTML Bootstrap ]]
