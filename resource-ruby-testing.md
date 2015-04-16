@@ -26,6 +26,12 @@
   - .not_found?
   - .bad_request?
 
+### Mocking and Stubbing in Minitest
+- [WebMock: Library for stubbing and setting expectations on HTTP requests in Ruby](https://github.com/bblimke/webmock)
+  - [How to Stub External Services in Tests](https://robots.thoughtbot.com/how-to-stub-external-services-in-tests)
+  - [Stubbing and Setting Expectations on HTTP Requests Is Now Easy With WebMock](https://www.new-bamboo.co.uk/blog/2009/11/24/stubbing-and-setting-expectations-on-http-requests-is-now-easy-with-webmock/)
+- [MiniTest::Mock](http://ruby-doc.org/stdlib-2.0.0/libdoc/minitest/rdoc/MiniTest/Mock.html)
+
 ### Rakefile for testing
 - [rake/testtask](https://stackoverflow.com/questions/4788288/how-to-run-all-the-tests-with-minitest)
 

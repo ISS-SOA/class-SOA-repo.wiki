@@ -37,9 +37,6 @@ see: [[DEV: Git]]
 - [Serializing (And Deserializing) Objects With Ruby](http://www.skorks.com/2010/04/serializing-and-deserializing-objects-with-ruby/)
 - [Marshaling from/to file](http://rubylearning.com/satishtalim/object_serialization.html)
 
-## SSH Keys
-- [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys)
-
 ## RESTful Services
 - Fundamentals of REST
     - [The REST Cookbook](http://restcookbook.com/)
