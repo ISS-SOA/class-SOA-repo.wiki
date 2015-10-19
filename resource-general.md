@@ -4,12 +4,15 @@
 - [Rails mindmap](https://dgosxlrnzhofi.cloudfront.net/custom_page_images/production/64/page_images/Rails_Competencies.png?1386276348)
 
 ## Unix
-- environment variables (for SINATRA_ENV and for keys/tokens)
+- Environment variables (for SINATRA_ENV and for keys/tokens)
+  - [The Rubyist’s Guide to Environment Variables](http://blog.honeybadger.io/ruby-guide-environment-variables/)
 - Linux Tutorial
 
 ## Ruby
 - [Codecademy: Ruby](http://www.codecademy.com/tracks/ruby)
-- Track student progress: http://www.codecademy.com/profile_name
+- Track student progress:
+  - `http://www.codecademy.com/profile_name`
+  - [Prognition](http://prognition.io)
 
 ## VCS using GIT
 see: [[DEV: Git]]

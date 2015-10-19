@@ -57,3 +57,4 @@
 
 ### API Playback Testing
 - [How to Test External APIs (Using VCR)](http://blog.carbonfive.com/2012/03/18/how-to-test-external-apis/)
+- [Writing an API Wrapper in Ruby with TDD](http://code.tutsplus.com/articles/writing-an-api-wrapper-in-ruby-with-tdd--net-23875)

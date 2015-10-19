@@ -15,6 +15,12 @@
 - Rackup
 - [Automatically reloading and rerunning an app](http://www.sinatrarb.com/faq.html#reloading)
 
+## Debugging Sinatra Apps
+- [Debugging a Simple Web Server](https://thesocietea.org/2015/06/debugging-a-simple-web-server/)
+  - cURL
+  - Pry (`binding.pry`)
+  - Ngrok
+
 ## HAML and Layouts
 - [An Introduction to Haml and Sinatra](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
   - Tutorial for learning Haml+Sinatra (classic app style)
