@@ -55,6 +55,12 @@
 - [Using Watir with Nokogiri](http://zeljkofilipin.com/watir-nokogiri/)
 - [Watir-Nokogiri gem](http://jkotests.wordpress.com/2013/08/21/watir-nokogiri-gem-published/)
 
+[Mechanize](https://github.com/sparklemotion/mechanize)
+- [Examples](http://docs.seattlerb.org/mechanize/EXAMPLES_rdoc.html)
+- [Basics Guide](http://docs.seattlerb.org/mechanize/GUIDE_rdoc.html)
+- Commands
+  - Get list of possible user agents: `puts Mechanize::AGENT_ALIASES.keys`
+
 ### API Playback Testing
 - [How to Test External APIs (Using VCR)](http://blog.carbonfive.com/2012/03/18/how-to-test-external-apis/)
 - [Writing an API Wrapper in Ruby with TDD](http://code.tutsplus.com/articles/writing-an-api-wrapper-in-ruby-with-tdd--net-23875)
