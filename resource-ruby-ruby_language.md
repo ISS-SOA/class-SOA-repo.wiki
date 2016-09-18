@@ -48,10 +48,11 @@ Install several utilities needed by Ruby on Linux:
 
 
 ### Installing Ruby (OSX or Linux)
-Install and use the latest Ruby through RVM:
+Install and use the latest Ruby through RVM.
+I've used `2.3.1` in the following instructions, but check the latest stable version at: [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/)
 
-    $ rvm install ruby-head
-    $ rvm use ruby-head
+    $ rvm install 2.3.1
+    $ rvm use 2.3.1
 
 List all the Ruby versions in RVM, and check the current version:
 
