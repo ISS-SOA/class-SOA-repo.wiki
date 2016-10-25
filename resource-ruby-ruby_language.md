@@ -108,6 +108,8 @@ List all the Ruby versions in RVM, and check the current version:
 Rubocop
   - [Rubocop (Github)](https://github.com/bbatsov/rubocop)
   - [How RuboCop can ease your code review pains](https://netguru.co/blog/how-rubocop-can-ease-your-code)
+  - [add rubocop in rake](https://coderwall.com/p/bo9q7g/add-rubocop-in-rake)
+  - [Integrate Rubocop in your workflow](https://intercityup.com/blog/integrate-rubocop-in-your-workflow.html)
 Types of offenses:
   - [Cyclomatic Complexity]: https://stackoverflow.com/questions/911637/what-is-cyclomatic-complexity
 
