@@ -15,23 +15,19 @@ RVM allows you to install many different versions of Ruby! This will be useful w
 - http://www.moncefbelyamani.com/how-to-install-xcode-homebrew-git-rvm-ruby-on-mac/
 - http://www.computersnyou.com/2673/2013/10/install-ruby-rails-macos-x-mavericks-10-9-mysql-step-step/
 
-First install Xcode command line tools, and then install Homebrew.
-
-Homebrew manages your installed packages (Linux users use `apt-get`)
+First install Xcode command line tools to make sure developer tools like RVM and Ruby work properly.
 
     $ xcode-select --install      # when asked, choose install
-    $ ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+
+Now, install RVM (refer to their instructions if you face problems):
+
+    $ \curl -sSL https://get.rvm.io | bash
 
 A lot of stuff is about to get installed to `/usr/local` -- take ownership of this directory from root (on a Mac, as with other POSIX compliant Unixes, `/usr/local` is for users only)
 
 (See discussion at: https://apple.stackexchange.com/questions/1393/are-my-permissions-for-usr-local-correct)
 
     $ sudo chown -R `whoami` /usr/local
-
-Then use Homebrew to install useful development packages and then RVM
-
-    $ brew install autoconf automake libtool libyaml readline libksba openssl
-    $ brew install rvm
 
 #### - RVM for Linux:
 - http://octopress.org/docs/setup/rvm/
@@ -48,11 +44,11 @@ Install several utilities needed by Ruby on Linux:
 
 
 ### Installing Ruby (OSX or Linux)
-Install and use the latest Ruby through RVM.
-I've used `2.3.1` in the following instructions, but check the latest stable version at: [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/)
+Install and use the latest version of Ruby through RVM.
+I've used `2.4.1` in the following instructions, but check the latest stable version at: [https://www.ruby-lang.org/en/downloads/](https://www.ruby-lang.org/en/downloads/)
 
-    $ rvm install 2.3.1
-    $ rvm use 2.3.1
+    $ rvm install 2.4.1
+    $ rvm use 2.4.1
 
 List all the Ruby versions in RVM, and check the current version:
 
