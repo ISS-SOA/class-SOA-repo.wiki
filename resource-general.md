@@ -1,40 +1,33 @@
 # SOA Class Online Resources
 
-## Mindmap of Modern Computing
-- [Rails mindmap](https://dgosxlrnzhofi.cloudfront.net/custom_page_images/production/64/page_images/Rails_Competencies.png?1386276348)
+## Mindmap of Web Computing Skills
+- [Rails mindmap](https://dgosxlrnzhofi.cloudfront.net/custom_page_images/production/64/page_images/Rails_Competencies.png)
 
 ## Unix
-- Environment variables (for SINATRA_ENV and for keys/tokens)
+- Environment variables (for RACK_ENV and for keys/tokens)
   - [The Rubyist’s Guide to Environment Variables](http://blog.honeybadger.io/ruby-guide-environment-variables/)
 - Linux Tutorial
 
 ## Ruby
 - [Codecademy: Ruby](http://www.codecademy.com/tracks/ruby)
-- Track student progress:
-  - `http://www.codecademy.com/profile_name`
-  - [Prognition](http://prognition.io)
 
-## VCS using GIT
-see: [[DEV: Git]]
-
-## Editor
+## Editors
 - Command Line Text Editors
-  - [Nano: made easy](http://www.tuxradar.com/content/text-editing-nano-made-easy)
+  - Nano - best if you are new to Unix
+    - Guide: [Nano made easy](http://www.tuxradar.com/content/text-editing-nano-made-easy)
   - Emacs
     - [Beginners tutorial](http://www.tuxradar.com/content/emacs-tutorial-beginners)
     - [Running shell/terminal in Emacs](http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/)
 - GUI Text Editors
-  - [SublimeText](http://www.sublimetext.com)
+  - [MS VisualStudio Code](https://code.visualstudio.com)
   - [Atom](https://atom.io)
-    - Intersting Plugins
-      - Git status
+  - [SublimeText](http://www.sublimetext.com)
 
 ## REPL (Pry)
 [Advantage of Pry over IRB](http://www.sitepoint.com/rubyists-time-pry-irb/)
 - how to change your editor for Pry:
   - Create a file: `~/.pryrc`
-  - Add line: `Pry.config.editor = 'vim'`
-
+  - Add line: `Pry.config.editor = 'nano'`
 
 ## Serialization/Marshaling
 - [Serializing (And Deserializing) Objects With Ruby](http://www.skorks.com/2010/04/serializing-and-deserializing-objects-with-ruby/)
@@ -59,8 +52,6 @@ see: [[DEV: Git]]
 ## HTML/CSS
 - [Learning HTML & CSS (CodeAcademy)](http://www.codecademy.com/tracks/web)
 - [Sinatra Views: Layout, Homepage, Menus](http://code.tutsplus.com/tutorials/an-introduction-to-haml-and-sinatra--net-14858)
-- Copying CSS is a bad idea:
-    - [websites looking out for copied designs](http://youthoughtwewouldntnotice.com/)
 
 ## Databases
 - ActiveRecord (local)
