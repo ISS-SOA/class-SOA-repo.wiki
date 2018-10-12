@@ -1,5 +1,11 @@
 # Version Control using Git and Github
 
+## Git Introduction
+
+### Git Introduction, Tutorials, References
+- (basic) [Gitimmersion.com](http://gitimmersion.com)
+- (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
+
 ### How Git Works
 - (advanced) [A Hacker’s Guide to Git](https://wildlyinaccurate.com/a-hackers-guide-to-git)
 - (advanced) [How Git Works](http://slidetocode.com/2013/08/25/how-git-works)
@@ -8,16 +14,48 @@
 - [Git-SCM Documentation](http://git-scm.com/doc)
 - [Git Reference](http://gitref.org/)
 
-## Basic Git Introduction
-### Git Introduction, Tutorials, References
-- (basic) [Gitimmersion.com](http://gitimmersion.com)
-- (advanced) [Learn Git Branching](http://pcottle.github.io/learnGitBranching)
+## Git Command Line Setup
+
+You can change your `bash` comand line to be more responsive to Git project folders and commands.
+
+### Git Completion
+
+You can setup Git to autocomplete your commands when you press `[tab]`. 
+For instructions on Linux/Mac, please see:
+https://stackoverflow.com/questions/12399002/how-to-configure-git-bash-command-line-completion
+
+### Git command line prompt
+
+You can setup your command line prompt to show you the status of Git version control in the current directory.
+Instructions for setup at: https://github.com/magicmonty/bash-git-prompt
 
 ## Git Commands
 
+### Git Init
+
+`git init`
+
 ### Git Status
 
-### Git Init
+`git status`
+
+### Git Log
+
+#### Basic logs
+
+`git log`
+
+#### Formatted logs with branching structure
+
+For more powerful and concise information about your branching structure, add the following to your `~/.gitconfig` file
+
+```bash
+[alias]
+  l = log --all --graph --date=short --pretty=format:'%C(yellow)%h%Creset%C(white bold)%d%Creset %C(white)%s%Creset %C(white dim)(%an on %ad)%Creset'
+  lh = !git l | head
+```
+
+Now you can do `git l` to see a stylized and well-formatted log history, or you can do `git lh` to just see the most recent commits in this format.
 
 ### Git Diff
 - [Check difference between local and remote branch](http://stackoverflow.com/questions/1800783/compare-local-git-branch-with-remote-branch)
